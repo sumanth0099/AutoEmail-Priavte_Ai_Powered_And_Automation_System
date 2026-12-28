@@ -1,0 +1,296 @@
+i had a project which was half completed right now i want u to finish the remaining part before going further i want to explain my project idea
+
+
+my project idea is ai email management system with ai powered
+Now a days companies receive large amounts of emails which are can't be answered by humans directly
+companies use different mail systems they can be gmail , outlook or anyother
+
+our idea combines full stack , automation , genAI , machine learning
+we made n8n automation setup and created a python service
+n8n automatically retrieves mails from inbox and gives them to ML service which was running using python
+it automatically classifies and insert data into following table
+
+Emails table
+     Column     |           Type           | Collation | Nullable |              Default
+----------------+--------------------------+-----------+----------+------------------------------------
+ id             | integer                  |           | not null | nextval('emails_id_seq'::regclass)
+ message_id     | text                     |           | not null |
+ sender_email   | text                     |           |          |
+ receiver       | text                     |           |          |
+ subject        | text                     |           |          |
+ body           | text                     |           |          |
+ received_at    | timestamp with time zone |           |          |
+ created_at     | timestamp with time zone |           |          | CURRENT_TIMESTAMP
+ read_status    | text                     |           |          |
+ category       | text                     |           |          |
+ email_category | text                     |           |          |
+ priority       | text                     |           |          |
+ phishing_score | double precision         |           |          |
+ sentiment      | text                     |           |          |
+ assigned_team  | text                     |           |          |
+ sender_name    | text                     |           |          |
+ embedding      | text                     |           |          |
+-----------------------------------------------------------------------------------------------------------
+
+Now we will be having all the emails when ever company mail receives a mail it automatically enters into db
+using it we have embedding of that mail also so that we can implmenet semantic search also
+currently we are using gmail as inbuilt feature if any changes that been want by company they can make using n8n nodes
+
+
+Above is how mails are received and sent into db
+
+
+Now based on category and priority level employees can access the mails
+below are tables
+tables still need to create
+Employees table
+
+Column	Data type	Constraints
+employee_id	SERIAL	PRIMARY KEY
+employee_name	VARCHAR(150)	NOT NULL
+employee_role	VARCHAR(30)	NOT NULL
+email_access_levels	TEXT[]	NOT NULL
+created_at	TIMESTAMPTZ	DEFAULT CURRENT_TIMESTAMP
+is_active	BOOLEAN	DEFAULT TRUE
+
+
+-----------------
+employee_teams
+
+Column	Data type	Constraints
+employee_id	INTEGER	FK → employees.employee_id
+team_id	INTEGER	FK → teams.id
+
+
+those are tables for employees team and members
+
+they use credentials given by company and see the mails they need to answer and extracts tasks from them (write a short one line summary)
+so that we need to create one more table which holds single line summary of mails
+
+if email had low priority then they can be answered by gen ai
+for gen ai i thought to use ollama model and groq
+i know its a security concern but its a normal project
+so i am providing two ways using ollama or groq as per company wish
+they can use
+employees have less time so i want to provide them a option called ai enable
+when ever they enable it for certain mail automatically ai takes care of that mail but employee need to provide a prompt(instructions)
+
+automatically ai will retrieve mails which have low priority and generates subject , body then inserts into following table
+
+ai_email_tasks
+Column	Data type	Constraints / Default	Purpose
+id	BIGSERIAL	PRIMARY KEY	Unique task ID
+email_id	INTEGER	NOT NULL, FK → emails.id	Reference to incoming email
+receiver_mail
+employee_id	INTEGER	NULL	Employee who requested the task; NULL for automatic tasks
+instruction	TEXT	NULL	Employee's instructions to GenAI
+tasks	TEXT	NULL	Tasks extracted from the email
+deadlines	TIMESTAMPTZ	NULL	Extracted deadline
+generated_subject	TEXT	NULL	AI-generated email subject
+generated_body	TEXT	NULL	AI-generated email body
+creator_type	VARCHAR(20)	NOT NULL	SYSTEM or EMPLOYEE
+regenerate_ai	BOOLEAN	DEFAULT TRUE	Indicates whether AI generation is required
+status	VARCHAR(30)	DEFAULT PENDING	Current processing status
+genai_provider	VARCHAR(30)	NULL	Provider used: Ollama or Groq
+attempts	INTEGER	DEFAULT 0	Number of processing attempts
+max_attempts	INTEGER	DEFAULT 3	Maximum permitted attempts
+created_at	TIMESTAMPTZ	DEFAULT CURRENT_TIMESTAMP	Task creation time
+updated_at	TIMESTAMPTZ	DEFAULT CURRENT_TIMESTAMP	Last update time
+
+
+
+
+
+Status	Description
+PENDING	Waiting for AI processing
+PROCESSING	Currently being processed
+GENERATED	AI content successfully generated
+QUEUED	Email inserted into outgoing_emails
+FAILED	Processing failed after maximum retries
+
+then automatically they needed to be sent for that i created three apis using n8n along with backend service
+send , reply  , delete are the tasks of those api
+
+
+Outgoing_emails
+
+      Column       |           Type           | Collation | Nullable |                   Default
+-------------------+--------------------------+-----------+----------+---------------------------------------------
+ id                | bigint                   |           | not null | nextval('outgoing_emails_id_seq'::regclass)
+ employee_id       | integer                  |           |          |
+ parent_message_id | text                     |           |          |
+ recipient_name    | text                     |           |          |
+ recipient_email   | text                     |           |          |
+ subject           | text                     |           |          |
+ body              | text                     |           |          |
+ source            | character varying(30)    |           |          |
+ email_action      | character varying(30)    |           | not null |
+ status            | character varying(30)    |           | not null | 'READY'::character varying
+ created_at        | timestamp with time zone |           |          | CURRENT_TIMESTAMP
+ updated_at        | timestamp with time zone |           |          | CURRENT_TIMESTAMP
+ scheduled_at      | timestamp with time zone |           |          |
+ attempts          | integer                  |           |          | 0
+ max_attempts      | integer                  |           |          | 3
+
+
+
+--------------------------------------------------------------------------------------------------------------------------
+
+
+data taken from ai_email_tasks
+will be inserted to outgoing_emails and also some scheduled mails also can be inserted
+our backend service keep retrieving and using those three apis 
+
+below are tables currently planned
+Emails table
+     Column     |           Type           | Collation | Nullable |              Default
+----------------+--------------------------+-----------+----------+------------------------------------
+ id             | integer                  |           | not null | nextval('emails_id_seq'::regclass)
+ message_id     | text                     |           | not null |
+ sender_email   | text                     |           |          |
+ receiver       | text                     |           |          |
+ subject        | text                     |           |          |
+ body           | text                     |           |          |
+ received_at    | timestamp with time zone |           |          |
+ created_at     | timestamp with time zone |           |          | CURRENT_TIMESTAMP
+ read_status    | text                     |           |          |
+ category       | text                     |           |          |
+ email_category | text                     |           |          |
+ priority       | text                     |           |          |
+ phishing_score | double precision         |           |          |
+ sentiment      | text                     |           |          |
+ assigned_team  | text                     |           |          |
+ sender_name    | text                     |           |          |
+ embedding      | text                     |           |          |
+-----------------------------------------------------------------------------------------------------------
+
+
+
+Outgoing_emails
+
+      Column       |           Type           | Collation | Nullable |                   Default
+-------------------+--------------------------+-----------+----------+---------------------------------------------
+ id                | bigint                   |           | not null | nextval('outgoing_emails_id_seq'::regclass)
+ employee_id       | integer                  |           |          |
+ parent_message_id | text                     |           |          |
+ recipient_name    | text                     |           |          |
+ recipient_email   | text                     |           |          |
+ subject           | text                     |           |          |
+ body              | text                     |           |          |
+ source            | character varying(30)    |           |          |
+ email_action      | character varying(30)    |           | not null |
+ status            | character varying(30)    |           | not null | 'READY'::character varying
+ created_at        | timestamp with time zone |           |          | CURRENT_TIMESTAMP
+ updated_at        | timestamp with time zone |           |          | CURRENT_TIMESTAMP
+ scheduled_at      | timestamp with time zone |           |          |
+ attempts          | integer                  |           |          | 0
+ max_attempts      | integer                  |           |          | 3
+
+
+
+--------------------------------------------------------------------------------------------------------------------------
+
+
+
+teams
+-------------------------------------------------------------------------------------------------------
+     Column      |           Type           | Collation | Nullable |              Default
+-----------------+--------------------------+-----------+----------+-----------------------------------
+ id              | integer                  |           | not null | nextval('teams_id_seq'::regclass)
+ organization_id | integer                  |           | not null |
+ team_name       | character varying(100)   |           | not null |
+ categories      | text[]                   |           | not null |
+ is_active       | boolean                  |           |          | true
+ created_at      | timestamp with time zone |           |          | CURRENT_TIMESTAMP
+
+
+--------------------------------------------------------------------------------------------------------------------------------
+
+
+
+
+tables still need to create
+Employees table
+
+Column	Data type	Constraints
+employee_id	SERIAL	PRIMARY KEY
+employee_name	VARCHAR(150)	NOT NULL
+employee_role	VARCHAR(30)	NOT NULL
+email_access_levels	TEXT[]	NOT NULL
+created_at	TIMESTAMPTZ	DEFAULT CURRENT_TIMESTAMP
+is_active	BOOLEAN	DEFAULT TRUE
+
+
+-----------------
+employee_teams
+
+Column	Data type	Constraints
+employee_id	INTEGER	FK → employees.employee_id
+team_id	INTEGER	FK → teams.id
+
+
+
+
+--------------------
+employee_ai_settings
+
+Column	Data type	Constraints
+employee_id	INTEGER	PRIMARY KEY, FK → employees.employee_id
+ai_enabled	BOOLEAN	DEFAULT FALSE
+updated_at	TIMESTAMPTZ	DEFAULT CURRENT_TIMESTAMP
+
+
+------------------------
+ai_email_tasks
+Column	Data type	Constraints / Default	Purpose
+id	BIGSERIAL	PRIMARY KEY	Unique task ID
+email_id	INTEGER	NOT NULL, FK → emails.id	Reference to incoming email
+employee_id	INTEGER	NULL	Employee who requested the task; NULL for automatic tasks
+instruction	TEXT	NULL	Employee's instructions to GenAI
+tasks	TEXT	NULL	Tasks extracted from the email
+deadlines	TIMESTAMPTZ	NULL	Extracted deadline
+generated_subject	TEXT	NULL	AI-generated email subject
+generated_body	TEXT	NULL	AI-generated email body
+creator_type	VARCHAR(20)	NOT NULL	SYSTEM or EMPLOYEE
+regenerate_ai	BOOLEAN	DEFAULT TRUE	Indicates whether AI generation is required
+status	VARCHAR(30)	DEFAULT PENDING	Current processing status
+genai_provider	VARCHAR(30)	NULL	Provider used: Ollama or Groq
+attempts	INTEGER	DEFAULT 0	Number of processing attempts
+max_attempts	INTEGER	DEFAULT 3	Maximum permitted attempts
+created_at	TIMESTAMPTZ	DEFAULT CURRENT_TIMESTAMP	Task creation time
+updated_at	TIMESTAMPTZ	DEFAULT CURRENT_TIMESTAMP	Last update time
+
+
+Status	Description
+PENDING	Waiting for AI processing
+PROCESSING	Currently being processed
+GENERATED	AI content successfully generated
+QUEUED	Email inserted into outgoing_emails
+FAILED	Processing failed after maximum retries
+
+
+
+----------------------------
+
+
+
+
+also provides frontend
+where it should contain a dashboard which shows overivews of messages sent , receieves, spam and all
+count as per sender 
+
+based on employee levels they will have different ui options 
+
+1.Dashboard:-This is where user can see detailed analytics of senders mails count,spam ,classified data , tasks, deadlines 
+2.chatbot:-chatbot is a main task
+actually i want to provide built in functions to chatbot
+based on user prompt chatbot will apply those functions and shows response to employee in chatActions
+for example if user asks to show me new mails i can view they can be hundred right for that i thought we will be providing one more table called chatActions
+chatbot automatically applies functions and result will be sent to that chatActions
+user can see all chatActions
+3.chatActions:-Already explained (here employee can also access gen ai as i said previously one line instruction)
+4.Manual VSRD(view send reply delete):-For manual mail management through ui but if employee wants
+5.History;-should be viewed by high priority people
+
+
+---------------------------------

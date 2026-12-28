@@ -1,0 +1,39 @@
+it should automatically first fetch for email data that have low priority and need to send one at each to gen ai
+
+
+and obtain subject , body 
+
+
+and insert it to message_outgoing 
+along with action as send
+
+
+
+also i want to do one more change
+
+create a new table
+employee_assistant or suggested me name
+this table contains 
+message_id|employee_id|Additions|Status
+
+
+
+
+
+first employee views a gmail which had high priority then if he had low time then he click answer by ai for that gmail and write some info through frontend
+
+
+our backend marks that gmail as read and insert that into above table 
+
+
+our backend continuously check above table and gives data to gen ai models it generates subject,body and adds to outgoings table
+
+
+
+employee_assistant_requests
+Column		Purpose
+id		Unique request ID
+message_id	Original Gmail message ID
+employee_id	Employee who requested assistance
+additions	Instructions provided by employee
+status		Request , processing status

@@ -1,0 +1,181 @@
+Problem Explanation – Problems Faced by Organizations
+Organizations rely heavily on email communication to manage their daily business operations, interact with customers and vendors, coordinate between departments, share important information, and handle business-related activities. As organizations grow, the volume of incoming and outgoing emails increases significantly, making communication management more complex and difficult.
+Managing large volumes of emails creates several challenges for organizations. Important business communications may get buried among unnecessary messages, resulting in missed opportunities and delayed responses. Tracking tasks, responsibilities, approvals, and deadlines through email conversations becomes difficult, often leading to incomplete tasks and a lack of accountability.
+Additionally, important business information, such as customer requirements, agreements, project updates, and decisions, can get lost in lengthy email conversations, making information retrieval time-consuming. Organizations also face security threats such as phishing attacks, fraudulent emails, malicious attachments, and unauthorized access, which can expose confidential business information.
+Another major challenge is the lack of centralized workflow management. Organizations often depend on multiple platforms for communication, task management, scheduling, approvals, and reporting. This creates fragmented information, inefficient coordination, and limited visibility into organizational activities.
+Traditional email management also involves considerable manual effort for composing, replying, forwarding, searching, organizing, and tracking emails. The absence of intelligent automation makes these activities time-consuming and affects overall organizational productivity.
+Therefore, organizations need a secure, intelligent, and centralized solution that can simplify email management, automate repetitive operations, prioritize important communications, improve workflow coordination, and maintain proper control over organizational information and access permissions.
+Problems Faced by Organizations
+1. Email Overload
+Organizations receive a massive volume of emails from customers, vendors, partners, employees, and other business stakeholders. Managing this volume makes it difficult to identify business-critical communications, prioritize important requests, and ensure that essential information receives timely attention.
+
+2. Slow Communication
+Delays in responding to customer inquiries, vendor communications, internal requests, and business-related discussions can affect organizational operations. These delays may impact customer satisfaction, business relationships, decision-making, and the timely execution of business activities.
+
+3. Poor Task Management
+Organizations often use email communications to distribute tasks, share instructions, assign responsibilities, and communicate deadlines. Without an integrated task-tracking mechanism, business assignments may remain untracked, deadlines may be missed, and project execution can become inefficient.
+
+4. Lack of Accountability
+Organizations may face difficulties tracking responsibility for business requests, approvals, assigned tasks, and operational activities. Without proper responsibility tracking, tasks may be overlooked, ownership may become unclear, and management may struggle to monitor departmental performance.
+
+5. Information Gets Lost
+Critical business information, including client requirements, project updates, agreements, approvals, and important decisions, can become buried in lengthy email conversations. This makes information retrieval difficult and may affect organizational decision-making, coordination, and business continuity.
+
+6. Email Security Risks
+Organizations handle confidential business information, financial records, customer data, and internal documents. Phishing attacks, fraudulent communications, malicious attachments, and unauthorized access can expose sensitive organizational data, resulting in financial losses, legal complications, and reputational damage.
+
+7. Too Many Unnecessary Emails
+Organizations generate and receive excessive internal notifications, duplicate communications, unnecessary CCs, automated updates, and irrelevant messages. This increases communication overhead, consumes organizational resources, and reduces the visibility of important business-related communications.
+
+8. No Centralized Workflow
+Organizations often manage communication, task assignments, approvals, scheduling, documentation, and business operations across multiple disconnected platforms. This creates fragmented information, limited departmental visibility, inefficient coordination, and difficulties in monitoring and managing organizational workflows.
+Proposed Solution – AutoEmail
+To overcome the challenges faced by organizations in managing large volumes of emails, we propose AutoEmail: Private AI-Powered Email Management and Automation System. It is an intelligent, centralized email management solution that integrates organizational email accounts with an AI-powered chatbot, allowing authorized users to perform various email-related operations through simple natural-language commands.
+AutoEmail uses Generative AI to understand user requests and perform operations such as composing, sending, replying to, forwarding, searching, and summarizing emails. It also uses Machine Learning techniques to classify emails, identify important communications, predict email priority, and detect potentially suspicious or phishing messages. This helps organizations manage their communication more efficiently and reduces the risk of missing important information.
+The system also automates routine activities such as scheduling meetings and deadlines in calendars, sending personalized bulk emails, generating email reports, and analyzing email statistics. Through intelligent alerts and email prioritization, users can quickly identify messages that require immediate attention.
+To improve organizational control and security, AutoEmail includes Role-Based Access Control (RBAC), which ensures that employees can access only the email data and operations permitted by their assigned roles. The system is designed for local deployment, allowing its backend, database, and AI/ML components to operate within the organization's controlled environment, depending on the deployment configuration. This helps maintain greater control over sensitive business information.
+Workflow automation is handled using tools such as n8n, while Generative AI, Machine Learning, and full-stack technologies work together to provide intelligent email processing and automation.
+Overall, AutoEmail aims to provide organizations with a secure, intelligent, and centralized email management platform that reduces manual effort, improves communication efficiency, supports better task tracking, strengthens access control, and streamlines day-to-day business operations.
+
+
+
+In short
+
+using AI chatbot and prompts
+employees can do following
+1. AI-Powered Email Classification & Prioritization
+	Predict email urgency using content, sender, deadlines and historical context.
+2. AI Email Agent – Send, Reply & Forward
+	Users interact with a conversational AI assistant to perform email operations using natural language.
+3. Intelligent Email Prioritization & Important Alerts
+	The system continuously monitors incoming emails and alerts users when something important requires attention.
+	Unlike Feature 1, which classifies and predicts priority, this feature focuses on delivering timely notifications and preventing missed communication
+4. Personalized Bulk Email Campaigns
+	Allows users to send personalized emails to multiple recipients without manually writing each email.
+5. Phishing & Suspicious Email Detection
+	The system analyzes incoming emails to identify potentially fraudulent or malicious communication.
+6. Schedule important details in calender
+	extracts important dates, deadlines, appointments and meetings from emails and helps users add them to their calendar
+7. Search for content , email , names , etc
+	Allows to automate searching with prompts
+8. Emails count per sender and analytics
+	Provides analytics about email communication by measuring how many emails users receive from different senders.
+9. Manage Authority – Data Access and Permissions
+	Controls which employees, teams and AI components are allowed to access particular email data and perform specific actions.
+	This is especially important when multiple employees use a company's email-management system
+10. Get report of emails
+
+
+
+
+
+
+
+
+
+
+
+
+Guide Details: 
+1. Name of the Guide 
+2. Designation 
+3. Qualification 
+: Mr. V.Veera Prasad 
+: Assistant Professor 
+: M Tech (Ph.D)
+
+
+
+student details
+TALLAPRAGADA VARSHITHA(23P31A0512)
+VINJIMALLA GRACE LEONA(23P31A0564)
+TETALA SUMANTH REDDY(23P31A0559)
+SAYAN KAR(23P31A0550)
+
+
+
+
+technical flow
+AutoEmail – Complete Workflow in 4 Steps
+Step 1: Incoming Email Processing
+- n8n detects new emails from the company's Gmail account.
+- Sends email details to the Python backend.
+- ML models perform:
+  - Email classification.
+  - Priority prediction.
+  - Team assignment.
+  - Suspicious email and phishing detection with a risk score.
+- Processed emails are stored in the database along with their classification, priority level, assigned team, security status and suspicion score.
+Tools used:
+- n8n – Email automation
+- Python + FastAPI – Backend
+- Scikit-learn – Classification, prioritization and suspicious email detection
+- PostgreSQL – Database
+Step 2: Email Embedding Generation
+- Sentence Transformers takes email content from the database and converts it into numerical representations called embeddings.
+- These embeddings are stored back in the database.
+- This enables searching emails based on their meaning rather than exact keywords.
+Tools used:
+- Sentence Transformers – Embedding generation
+- PostgreSQL + pgvector – Embedding storage and similarity search
+Step 3: AI Chatbot and Email Search
+- Employees interact with the AI chatbot through the frontend.
+- GenAI understands employee prompts.
+- GenAI identifies the required function/tool and its arguments.
+- FastAPI checks employee permissions (team and priority access) before executing the requested operation.
+- If semantic search is needed, Sentence Transformers converts the search prompt into an embedding.
+- pgvector searches for relevant emails in the database.
+- GenAI generates a response and displays it to the employee.
+Tools used:
+- React.js – Frontend and chatbot
+- Python + FastAPI – Backend, tool execution and permission checking
+- Ollama – Local GenAI model
+- Sentence Transformers – Prompt embeddings
+- PostgreSQL + pgvector – Semantic search
+Step 4: Local Deployment Using Docker
+- All project components are packaged and run using Docker.
+- Docker Compose manages all services together.
+- The application runs on the company's local infrastructure.
+Tools used:
+- Docker – Packages and runs individual services.
+- Docker Compose – Manages all services together.
+Five services included:
+1. React.js – Frontend
+2. FastAPI – Backend (including Scikit-learn and Sentence Transformers)
+3. n8n – Workflow automation
+4. PostgreSQL + pgvector – Database
+5. Ollama – Local GenAI model
+
+
+
+
+Above all data of our project
+now i am going to give u my clg logo
+and also a ppt made by us
+
+now make changes in it 
+with following
+(1) Title slide(Project title Guide name Batch Details) 
+(2) Abstract 
+(3)Problem definition/Statement 
+(4)Motivation behind the problem 
+(5)Existing System ( if any ) and drawbacks
+(6)Proposed System 
+(7)How Our System Works (Architecture)
+(8)Expected Outcomes and Evaluation Metrics
+(9) Quiries
+
+
+
+
+and give me a new ppt
+
+
+make sure clg logo is there in every page
+ADITYA COLLEGE OF ENGINEERING & TECHNOLOGY (A)
+An Autonomous Institution  ·  Approved by AICTE, New Delhi  ·  Permanently Affiliated to JNTUK, Kakinada
+Accredited by NBA  ·  NAAC (A+) with CGPA of 3.4  ·  Surampalem, Kakinada Dist. – 533437
+
+clg details
+
+if possible modify first page (which will be clg logo) make it nice

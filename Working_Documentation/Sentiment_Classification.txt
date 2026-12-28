@@ -1,0 +1,4 @@
+Sentiment Classification-->DistilBERT(Pretrained sentiment model)
+
+
+we will analyse the emotional tone of incoming emails and classify them into three categories: POSITIVE, NEGATIVE, and NEUTRAL. We will use a pre-trained DistilBERT model to analyse the context and meaning of email sentences and predict their sentiment with a confidence score. We chose DistilBERT because it understands the context of words better than basic word-frequency techniques, is smaller and faster than the original BERT model, and does not require us to train a sentiment model from scratch

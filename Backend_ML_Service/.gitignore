@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Environment variables
+.env
+
+# Trained model binaries (generated locally by training scripts)
+app/models/*.joblib
+app/models/*.pkl
+
+# Hugging Face / Torch local cache
+.cache/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log

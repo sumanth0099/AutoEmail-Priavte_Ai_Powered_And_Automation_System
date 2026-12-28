@@ -1,0 +1,8 @@
+Phishing Detection----->TF-IDF + Logistic Regression
+Logistic Regression with TF-IDF for Phishing Detection.
+- TF-IDF: Converts email text into numerical features.
+- Logistic Regression: Predicts the probability that an email is phishing (0–100).
+
+
+why this?
+We chose TF-IDF + Logistic Regression because phishing emails often contain suspicious language patterns, such as fake warnings, urgent requests, password verification messages, and threats of account suspension. TF-IDF converts these text patterns into numerical features, and Logistic Regression learns from previously labelled legitimate and phishing emails to identify similar patterns in new emails. It can also estimate the probability that an email is phishing, allowing AutoEmail to generate a risk score from 0 to 100. This approach is computationally lightweight, easy to train, and suitable for our initial phishing detection system

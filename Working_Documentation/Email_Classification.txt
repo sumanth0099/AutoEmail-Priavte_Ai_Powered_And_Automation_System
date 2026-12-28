@@ -1,0 +1,34 @@
+Email Classification
+
+we are using TF-IDF + Logistic Regression
+
+They are two different techniques that work together
+- TF-IDF: Converts email text into numerical features that a machine learning algorithm can understand
+- Logistic Regression: Learns from those numerical features and predicts the email category
+
+
+
+TF-IDF
+TF-IDF stands for: Term Frequency – Inverse Document Frequency
+It is a text-processing technique used in Natural Language Processing (NLP)
+It measures how important a word is in a particular document compared to a collection of documents
+(in our case email)
+
+TF-IDF has two formula see in jpg provided
+Once TF-IDF calculates the scores for each word, it combines them into a numerical vector.
+Example:-
+Email: "Payment failed"
+TF-IDF Vector:
+[0.088, 0.176]
+
+----------------------------------
+Now
+Logistic Regression is a supervised machine learning algorithm used for classification tasks.
+It learns patterns from labelled training data and calculates the probability of each possible category.
+In AutoEmail, it uses TF-IDF numerical features to predict the email category, such as FINANCE, SUPPORT, or SALES
+
+flow:-
+1. Logistic Regression receives this numerical vector.
+2. It uses patterns learned from previously labelled emails.
+3. It calculates a probability for each email category.
+4. It selects the category with the highest probability.

@@ -1,0 +1,5 @@
+Algorithm: Rule-Based Mapping
+1. Email Classification predicts the email category (FINANCE, SALES, SUPPORT, HR, etc.).
+2. Team Assignment receives that predicted category.
+3. It fetches the organization's available teams from PostgreSQL.
+4. It assigns the email to a team that can handle that category.

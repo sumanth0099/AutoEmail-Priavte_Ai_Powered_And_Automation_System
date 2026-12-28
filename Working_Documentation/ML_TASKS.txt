@@ -1,0 +1,10 @@
+Email Classification---->TF-IDF + Logistic Regression
+Priority Prediction---->Random Forest
+Phishing Detection----->TF-IDF + Logistic Regression
+Sentiment Classification-->DistilBERT(Pretrained sentiment model)
+Team Assignment--->Rule-based mapping initially, ML later if needed
+Vector Conversion
+
+
+
+Sentence Transformers ( all-MiniLM-L6-v2)

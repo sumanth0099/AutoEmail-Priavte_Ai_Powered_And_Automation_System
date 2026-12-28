@@ -1,0 +1,7 @@
+we'll use the pre-trained all-MiniLM-L6-v2 model.
+How does it work?
+1. Input: Combine the email subject and body into one text.
+2. Tokenization: The model breaks the text into smaller units called tokens.
+3. Model Processing: The pre-trained Transformer model analyses the words and their context.
+4. Embedding Generation: It converts the processed text into a numerical vector of 384 dimensions.
+5. Storage: We store the generated vector in PostgreSQL using pgvector.

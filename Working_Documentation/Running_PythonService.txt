@@ -1,0 +1,91 @@
+Here is the complete guide for running on your current machine, setting up on a new system, and updating training data.
+
+---
+
+### 1. How to Run This Service (Current System)
+
+Everything (`.venv`, dependencies, trained `.joblib` models, and cached Hugging Face models) is already set up in [Backend_ML_Service](file:///c:/Users/suman/Documents/Final_Year_Project/Backend_ML_Service).
+
+1. **Open PowerShell and go to the project folder:**
+   ```powershell
+   cd C:\Users\suman\Documents\Final_Year_Project\Backend_ML_Service
+   ```
+2. **Create `.env` (one-time setup) with your PostgreSQL credentials:**
+   ```powershell
+   Copy-Item .env.example .env
+   notepad .env
+   ```
+   Set `DB_PASSWORD` (and update `DB_HOST`, `DB_PORT`, `DB_NAME`, `DB_USER` if needed).
+3. **Start the FastAPI server:**
+   ```powershell
+   .venv\Scripts\uvicorn.exe app.main:app --host 0.0.0.0 --port 8000
+   ```
+   *(Keep this terminal running. For Dockerized n8n, send requests to `http://host.docker.internal:8000/process-emails`.)*
+4. **Verify health in a second terminal:**
+   ```powershell
+   Invoke-RestMethod -Uri http://localhost:8000/health
+   ```
+
+---
+
+### 2. How to Run on a New System
+
+Copy the `Backend_ML_Service` folder (excluding `.venv/` and `.env`; you can include `app/models/*.joblib` or retrain on the new machine). Then choose **Python** or **Docker**:
+
+#### Option A: Python Virtual Environment (Windows / Linux / macOS)
+1. Install **Python 3.10+** (e.g., 3.11 or 3.14) and ensure internet access on first run so Hugging Face downloads `lxyuan/distilbert-base-multilingual-cased-sentiments-student` and `all-MiniLM-L6-v2`.
+2. Create and activate a virtual environment, then install dependencies:
+   ```powershell
+   cd path\to\Backend_ML_Service
+   python -m venv .venv
+   .venv\Scripts\Activate.ps1        # Linux/macOS: source .venv/bin/activate
+   pip install --upgrade pip
+   pip install -r requirements.txt
+   ```
+3. Create `.env` from [.env.example](file:///c:/Users/suman/Documents/Final_Year_Project/Backend_ML_Service/.env.example) with the new machine's PostgreSQL credentials.
+4. Train the 3 Scikit-learn models (if you did not copy `app/models/*.joblib`):
+   ```powershell
+   python -m training.train_classification
+   python -m training.train_priority
+   python -m training.train_phishing
+   ```
+5. Start the API:
+   ```powershell
+   uvicorn app.main:app --host 0.0.0.0 --port 8000
+   ```
+
+#### Option B: Docker
+1. Create `.env` from [.env.example](file:///c:/Users/suman/Documents/Final_Year_Project/Backend_ML_Service/.env.example). *(If PostgreSQL runs on the host machine instead of another container, set `DB_HOST=host.docker.internal` in `.env`.)*
+2. Ensure `app/models/*.joblib` exist (either copied or trained beforehand), then build and run using [Dockerfile](file:///c:/Users/suman/Documents/Final_Year_Project/Backend_ML_Service/Dockerfile):
+   ```powershell
+   docker build -t autoemail-ml .
+   docker run -d --name autoemail-ml -p 8000:8000 --env-file .env -v ${PWD}/app/models:/app/app/models -v hf_cache:/root/.cache/huggingface autoemail-ml
+   ```
+
+---
+
+### 3. How to Update Data and Retrain Models
+
+1. **Edit or append rows in the CSV files inside `training_data/`** *(keep the exact header row and at least 2 samples per class)*:
+   - [email_classification.csv](file:///c:/Users/suman/Documents/Final_Year_Project/Backend_ML_Service/training_data/email_classification.csv) → columns: `subject,body,email_category`
+     - Allowed `email_category`: `SALES`, `SUPPORT`, `FINANCE`, `HR`, `RECRUITMENT`, `EDUCATION`, `GENERAL`
+   - [priority_training.csv](file:///c:/Users/suman/Documents/Final_Year_Project/Backend_ML_Service/training_data/priority_training.csv) → columns: `subject,body,priority`
+     - Allowed `priority`: `CRITICAL`, `HIGH`, `MEDIUM`, `LOW`
+   - [phishing_training.csv](file:///c:/Users/suman/Documents/Final_Year_Project/Backend_ML_Service/training_data/phishing_training.csv) → columns: `subject,body,is_phishing`
+     - Allowed `is_phishing`: `0` (legitimate) or `1` (phishing)
+   - *(Tip: Wrap text containing commas in double quotes `"..."`.)*
+
+2. **Run the training script(s) for whichever CSV you updated:**
+   ```powershell
+   .venv\Scripts\python.exe -m training.train_classification
+   .venv\Scripts\python.exe -m training.train_priority
+   .venv\Scripts\python.exe -m training.train_phishing
+   ```
+   Each script splits 80/20, prints Accuracy / F1 / Classification Report / Confusion Matrix, and overwrites the corresponding `.joblib` file in `app/models/`.
+
+3. **Restart the FastAPI server** (`Ctrl+C`, then run `uvicorn` again) so it loads the newly saved `.joblib` models into memory. *(Sentiment DistilBERT and `all-MiniLM-L6-v2` do not need retraining.)*
+
+4. **Run the test suite to verify nothing broke:**
+   ```powershell
+   .venv\Scripts\python.exe -m pytest -v
+   ```

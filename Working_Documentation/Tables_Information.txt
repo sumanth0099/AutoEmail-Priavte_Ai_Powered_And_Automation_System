@@ -1,0 +1,119 @@
+Emails table
+     Column     |           Type           | Collation | Nullable |              Default
+----------------+--------------------------+-----------+----------+------------------------------------
+ id             | integer                  |           | not null | nextval('emails_id_seq'::regclass)
+ message_id     | text                     |           | not null |
+ sender_email   | text                     |           |          |
+ receiver       | text                     |           |          |
+ subject        | text                     |           |          |
+ body           | text                     |           |          |
+ received_at    | timestamp with time zone |           |          |
+ created_at     | timestamp with time zone |           |          | CURRENT_TIMESTAMP
+ read_status    | text                     |           |          |
+ category       | text                     |           |          |
+ email_category | text                     |           |          |
+ priority       | text                     |           |          |
+ phishing_score | double precision         |           |          |
+ sentiment      | text                     |           |          |
+ assigned_team  | text                     |           |          |
+ sender_name    | text                     |           |          |
+ embedding      | text                     |           |          |
+-----------------------------------------------------------------------------------------------------------
+
+
+
+Outgoing_emails
+
+      Column       |           Type           | Collation | Nullable |                   Default
+-------------------+--------------------------+-----------+----------+---------------------------------------------
+ id                | bigint                   |           | not null | nextval('outgoing_emails_id_seq'::regclass)
+ employee_id       | integer                  |           |          |
+ parent_message_id | text                     |           |          |
+ recipient_name    | text                     |           |          |
+ recipient_email   | text                     |           |          |
+ subject           | text                     |           |          |
+ body              | text                     |           |          |
+ source            | character varying(30)    |           |          |
+ email_action      | character varying(30)    |           | not null |
+ status            | character varying(30)    |           | not null | 'READY'::character varying
+ created_at        | timestamp with time zone |           |          | CURRENT_TIMESTAMP
+ updated_at        | timestamp with time zone |           |          | CURRENT_TIMESTAMP
+ scheduled_at      | timestamp with time zone |           |          |
+ attempts          | integer                  |           |          | 0
+ max_attempts      | integer                  |           |          | 3
+
+
+
+--------------------------------------------------------------------------------------------------------------------------
+
+
+
+teams
+-------------------------------------------------------------------------------------------------------
+     Column      |           Type           | Collation | Nullable |              Default
+-----------------+--------------------------+-----------+----------+-----------------------------------
+ id              | integer                  |           | not null | nextval('teams_id_seq'::regclass)
+ organization_id | integer                  |           | not null |
+ team_name       | character varying(100)   |           | not null |
+ categories      | text[]                   |           | not null |
+ is_active       | boolean                  |           |          | true
+ created_at      | timestamp with time zone |           |          | CURRENT_TIMESTAMP
+
+
+--------------------------------------------------------------------------------------------------------------------------------
+
+
+
+
+tables still need to create
+Employees table
+
+Column	Data type	Constraints
+employee_id	SERIAL	PRIMARY KEY
+employee_name	VARCHAR(150)	NOT NULL
+employee_role	VARCHAR(30)	NOT NULL
+email_access_levels	TEXT[]	NOT NULL
+created_at	TIMESTAMPTZ	DEFAULT CURRENT_TIMESTAMP
+is_active	BOOLEAN	DEFAULT TRUE
+
+
+-----------------
+employee_teams
+
+Column	Data type	Constraints
+employee_id	INTEGER	FK → employees.employee_id
+team_id	INTEGER	FK → teams.id
+
+
+
+
+--------------------
+employee_ai_settings
+
+Column	Data type	Constraints
+employee_id	INTEGER	PRIMARY KEY, FK → employees.employee_id
+ai_enabled	BOOLEAN	DEFAULT FALSE
+updated_at	TIMESTAMPTZ	DEFAULT CURRENT_TIMESTAMP
+
+
+------------------------
+ai_email_tasks
+
+Column	Data type	Purpose
+id	BIGSERIAL	PRIMARY KEY
+email_id	INTEGER	Reference to emails.id
+employee_id	INTEGER	Employee who initiated the request; NULL for automatic AI processing
+instruction	TEXT	Employee instructions; NULL for automatic processing
+tasks	TEXT	AI-extracted task or short description
+deadlines	TIMESTAMPTZ	Extracted deadline; NULL if unavailable
+generated_subject	TEXT	Subject generated by GenAI
+generated_body	TEXT	Body generated by GenAI
+creator_type	VARCHAR(20)	SYSTEM / EMPLOYEE
+status	VARCHAR(30)	Processing status[PENDING , PROCESSING , INSERTED]
+created_at	TIMESTAMPTZ	Creation time
+updated_at	TIMESTAMPTZ	Last update time
+
+
+
+----------------------------
+

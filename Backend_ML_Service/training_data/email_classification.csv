@@ -1,0 +1,421 @@
+subject,body,email_category
+"Enterprise pricing quote request","Hi team, we would like a formal pricing quote for 150 annual seats on your enterprise plan.",SALES
+"Request for product demo","Hello, I am the VP of Operations at Apex Corp and would love to schedule a live product demo next week.",SALES
+"Shop smarter with ChatGPT","Find the right product faster. ChatGPT Shopping made simple with curated product comparisons and offers.",SALES
+"Volume licensing discount inquiry","Can you share tier pricing and bulk discount options for 500 user licenses?",SALES
+"Annual subscription upgrade","We are currently on the starter plan and want to upgrade to the Pro tier before next month.",SALES
+"Partnership and reseller proposal","Our agency wants to become an authorized reseller of your SaaS platform in Southeast Asia.",SALES
+"Custom enterprise SLA and quote","Please send a custom commercial proposal including dedicated support and volume pricing.",SALES
+"Holiday software bundle promotion","Save 30 percent on all annual team plans when you upgrade before Friday.",SALES
+"B2B lead inquiry from website","I downloaded your whitepaper and would like to speak with an account executive about purchasing.",SALES
+"Renewal quote for 2027 contract","Our current contract expires in 30 days. Please send the renewal quote for 80 seats.",SALES
+"Compare Pro vs Enterprise tiers","Could your sales representative walk us through the pricing differences between Pro and Enterprise?",SALES
+"Exclusive early access offer","Unlock premium analytics tools at a special launch discount for existing customers.",SALES
+"Purchase order follow-up for new licenses","We approved the budget for 25 additional seats; please send the updated order form.",SALES
+"Request for commercial proposal RFP","Attached are our procurement requirements. Please submit your commercial bid by Tuesday.",SALES
+"Trial account conversion inquiry","Our 14-day free trial ends tomorrow and we want to purchase a yearly team subscription.",SALES
+"New client onboarding package quote","What is the setup fee and monthly retainer for onboarding a 40-person sales department?",SALES
+"Discount code for annual billing","Do you offer nonprofit or startup discounts on annual subscription packages?",SALES
+"Expanding usage across regional offices","We want to roll out your platform to three additional branches and need expansion pricing.",SALES
+"Product catalog and price list request","Please email your latest software catalog and enterprise rate card.",SALES
+"Demo follow-up and contract terms","Thanks for the demo yesterday. Please share the master service agreement and pricing sheet.",SALES
+"Sponsorship and exhibition packages","We are interested in purchasing the gold sponsorship package for your upcoming trade expo.",SALES
+"Multi-year subscription commitment","What discount applies if we sign a three-year contract for 200 seats?",SALES
+"Upgrade quote for AI add-on","How much does it cost to add the AI automation module to our existing subscription?",SALES
+"Procurement vendor registration","To issue a purchase order for your software, please complete our vendor pricing form.",SALES
+"Seasonal promotion on smart tools","Discover new product recommendations and save on your next order with our limited-time offer.",SALES
+"Customer inquiry about team bundles","We are looking to buy a software bundle for our marketing and sales teams.",SALES
+"Quote request for API tier","Our traffic has grown and we need pricing for the high-volume API plan.",SALES
+"Interested in switching from competitor","We are evaluating alternatives to our current CRM and want to see your pricing.",SALES
+"Request for signed sales quotation","Finance needs a formal signed PDF quotation before approving our software purchase.",SALES
+"Add-on storage pricing question","How much is an extra 5 TB of cloud storage on top of our current business plan?",SALES
+"Cannot log into dashboard","Whenever I enter my credentials, the login page refreshes with an unexpected 500 error.",SUPPORT
+"Urgent bug in export feature","Exporting CSV reports fails with a timeout error whenever more than 100 rows are selected.",SUPPORT
+"Password reset link not arriving","I clicked forgot password three times today but never received the reset email.",SUPPORT
+"API returning 502 bad gateway","Our production webhook integration started receiving 502 errors from your API twenty minutes ago.",SUPPORT
+"Two-factor authentication locked out","I got a new phone and lost access to my authenticator app. Please help reset my 2FA.",SUPPORT
+"Help configuring SSO with Okta","We followed the documentation for SAML SSO but users get an invalid assertion error.",SUPPORT
+"Mobile app crashing on startup","After updating to version 4.2 on Android, the app crashes immediately when opening the inbox.",SUPPORT
+"Missing attachments in received emails","Several incoming customer tickets appear without their PDF attachments in the portal.",SUPPORT
+"How to configure webhook retries","Could technical support explain how exponential backoff works for failed webhook deliveries?",SUPPORT
+"Account permissions issue","I am listed as an admin, yet I still see access denied when opening team settings.",SUPPORT
+"Slow page load on analytics tab","The analytics dashboard takes over 45 seconds to render charts since yesterday.",SUPPORT
+"SSL certificate warning on custom domain","Our branded portal shows an expired SSL certificate warning in Chrome.",SUPPORT
+"Need help restoring deleted folder","A team member accidentally archived an entire workspace folder. Can support recover it?",SUPPORT
+"Integration sync stuck at 90 percent","Our PostgreSQL sync job has been stuck at 90 percent for the past three hours.",SUPPORT
+"Error 403 when calling /process-emails","Our n8n workflow gets HTTP 403 when posting payloads to the ML endpoint.",SUPPORT
+"Desktop notifications not triggering","Desktop alerts stopped appearing on Windows 11 even though permissions are enabled.",SUPPORT
+"Need assistance migrating legacy data","Can support guide us on importing 10,000 historical records without duplicates?",SUPPORT
+"Billing portal login error","I am trying to download last month's receipt but the billing portal throws a session expired error.",SUPPORT
+"Search bar returning empty results","Searching for valid customer names in the inbox returns zero matches.",SUPPORT
+"Broken dark mode contrast in UI","Text inside modal dialogs is unreadable when dark mode is enabled.",SUPPORT
+"Rate limit errors during batch import","We are hitting 429 rate limit errors even though we only send 10 requests per minute.",SUPPORT
+"Email forwarding rule not firing","Our auto-forward rule for urgent messages stopped triggering this morning.",SUPPORT
+"Help desk ticket #4821 follow-up","Checking in on ticket 4821 regarding the timezone mismatch in scheduled reports.",SUPPORT
+"Calendar sync duplicating events","Every meeting synced from Google Calendar appears twice in our dashboard.",SUPPORT
+"Database connection timeout error","The backend logs show psycopg connection pool timeout when traffic spikes.",SUPPORT
+"Audio playback glitch in training portal","Video tutorials load fine, but there is no audio on Safari.",SUPPORT
+"Request to whitelist static IP","Please whitelist our office static IP address so our automated tests can connect.",SUPPORT
+"CSV upload encoding problem","Uploading UTF-8 CSV files garbles accented characters in customer names.",SUPPORT
+"Need log diagnostics for failed job","Attached is the correlation ID for a failed background job. Please investigate.",SUPPORT
+"Feature malfunction after release","Since last night's update, clicking save on user profiles does nothing.",SUPPORT
+"Invoice #INV-2026-089 attached","Please find attached invoice INV-2026-089 for October cloud infrastructure services, due within 30 days.",FINANCE
+"Monthly expense reimbursement approval","Your travel expense reimbursement of $420.50 has been approved and will be credited on Friday.",FINANCE
+"Quarterly tax statement ready","Download your Q3 corporate tax summary and GST filing statement from the accounting portal.",FINANCE
+"Overdue payment reminder for invoice #4412","This is a friendly reminder that invoice 4412 for $3,200 is now 10 days past due.",FINANCE
+"Wire transfer confirmation","We have initiated the ACH wire transfer of $12,500 for vendor invoice PO-9981.",FINANCE
+"Annual budget planning spreadsheet","Department heads must submit FY2027 operational budget forecasts by November 15.",FINANCE
+"Credit memo issued for overcharge","A credit memo of $185.00 has been applied to your account for last month's duplicate billing.",FINANCE
+"Request for W-9 and bank details","Accounts payable needs your updated W-9 form and bank routing details to process payment.",FINANCE
+"Payroll funding transfer notice","Please authorize the payroll disbursement batch totaling $84,300 before 3 PM.",FINANCE
+"Receipt for SaaS subscription payment","Thank you for your payment of $499.00. Your official billing receipt is attached.",FINANCE
+"Audit request for Q2 ledger entries","External auditors requested supporting receipts for ledger entries 1042 through 1088.",FINANCE
+"Purchase order PO-7741 approved","Finance has approved purchase order PO-7741 for new engineering laptops.",FINANCE
+"Corporate credit card statement reconciliation","Please upload itemized receipts for all corporate card charges made in October.",FINANCE
+"Refund processed for cancelled order","Your refund of $240.00 has been processed and will reflect on your statement in 3-5 business days.",FINANCE
+"Accounts receivable aging report","Attached is this week's aging report highlighting balances over 60 days.",FINANCE
+"Tax exemption certificate submission","Please update our billing profile with the attached state sales tax exemption certificate.",FINANCE
+"Vendor invoice discrepancy","The billed unit price on invoice 7821 does not match the agreed rate in our contract.",FINANCE
+"Monthly financial close checklist","Accounting close begins Monday; please finalize all accruals and journal entries.",FINANCE
+"Petty cash reconciliation notice","Branch managers should submit signed petty cash logs by the 28th of each month.",FINANCE
+"Payment method declined notice","Your automatic invoice payment failed because the card on file expired.",FINANCE
+"Capital expenditure approval request","Requesting finance sign-off on $18,000 capex for on-premise GPU server hardware.",FINANCE
+"Dividend and equity distribution update","Shareholder distribution statements for Q4 have been posted to the finance portal.",FINANCE
+"Bank reconciliation mismatch","There is a $75.20 variance between the merchant settlement report and our bank deposit.",FINANCE
+"Updated payment terms request","Can finance approve net-45 payment terms for our new enterprise supplier?",FINANCE
+"Annual financial audit kickoff","Our accounting firm will begin the FY2026 financial statement audit next Monday.",FINANCE
+"Invoice approval needed for marketing agency","Please approve the $4,500 retainer invoice from Horizon Media.",FINANCE
+"Forex settlement confirmation","Your international EUR to USD wire settlement completed at rate 1.092.",FINANCE
+"Cost center reallocation request","Move cloud hosting charges from cost center 204 to engineering cost center 301.",FINANCE
+"Insurance premium billing notice","Annual commercial liability insurance premium invoice is due on December 1.",FINANCE
+"Quarterly cash flow projection","Attached is the updated Q1 cash flow forecast and runway analysis.",FINANCE
+"Annual leave request for December","Hi HR, I would like to apply for 5 days of annual paid leave from December 21 to December 25.",HR
+"Open enrollment for health insurance","Benefits open enrollment closes this Friday. Please select your medical and dental plans.",HR
+"Updated work from home policy","Please review the revised hybrid work policy effective next quarter in the employee handbook.",HR
+"Annual performance appraisal cycle","Self-evaluations for the 2026 performance review cycle are due by November 30.",HR
+"Employee onboarding checklist","Welcome aboard! Please complete your tax withholding, emergency contact, and badge forms.",HR
+"Mandatory workplace compliance training","All full-time staff must complete the annual anti-harassment and ethics course this month.",HR
+"Parental leave policy inquiry","Could HR share the documentation required to apply for paternity leave next spring?",HR
+"Sick leave notification","I have a fever today and will be taking a sick day. I will check urgent messages tomorrow.",HR
+"Employee recognition awards nomination","Submit your nominations for Q4 Peer Excellence Awards through the HR portal.",HR
+"Update to bereavement and wellness days","We are adding two paid mental health wellness days to every employee's PTO balance.",HR
+"Payroll tax form W-2 availability","Your digital year-end tax forms are now available in the HR self-service portal.",HR
+"Employee exit interview scheduling","Please book a 30-minute exit interview with HR prior to your final working day.",HR
+"Workplace ergonomics reimbursement","Employees may claim up to $300 for home office chairs and desks via HR benefits.",HR
+"Grievance and employee relations support","If you wish to speak confidentially with HR regarding a workplace concern, reply to book time.",HR
+"Team promotion and title change announcement","Congratulations on your promotion to Senior Engineer effective November 1.",HR
+"Attendance and holiday calendar 2027","The official list of paid company holidays for 2027 has been published by HR.",HR
+"Relocation assistance policy details","Here are the relocation reimbursement limits for employees transferring to the Austin office.",HR
+"Medical insurance claim question","Whom should I contact in HR if my dependent was omitted from the new insurance card?",HR
+"Probation review completion notice","Your 90-day probationary period review has been completed and filed with HR.",HR
+"Employee referral bonus payout","Your referral bonus for Sarah Chen will be paid in the next payroll cycle.",HR
+"Sabbatical leave eligibility","Employees completing five years of continuous service are eligible for a 4-week paid sabbatical.",HR
+"Code of conduct acknowledgment","Please sign the updated employee code of conduct acknowledgment in Workday.",HR
+"Gym and wellness stipend enrollment","Upload your monthly fitness membership receipt to claim the HR wellness stipend.",HR
+"ID badge replacement request","I misplaced my office access badge; please issue a replacement at reception.",HR
+"Request for employment verification letter","I need an official HR employment verification letter for my apartment lease application.",HR
+"Manager coaching workshop invitation","HR is hosting a leadership feedback workshop for all new people managers.",HR
+"Update emergency contact information","Please verify that your home address and emergency contact details are current in HRIS.",HR
+"Flexible working hours approval","Your request to shift core hours to 8 AM - 4 PM has been approved by HR.",HR
+"Long service anniversary recognition","Join us in celebrating employees reaching their 5-year and 10-year work anniversaries.",HR
+"HR policy clarification on overtime","Non-exempt employees must obtain supervisor approval before logging overtime hours.",HR
+"Application for Senior Python Developer","Dear hiring team, please find attached my resume for the Senior Python Developer opening.",RECRUITMENT
+"Interview invitation for ML Engineer role","We reviewed your application and would love to invite you for a 45-minute technical interview.",RECRUITMENT
+"Technical coding assessment link","Please complete the 90-minute HackerRank backend assessment within the next 5 days.",RECRUITMENT
+"Formal job offer letter","We are thrilled to extend a formal offer to join our AI Engineering team as a Machine Learning Engineer.",RECRUITMENT
+"Candidate resume for Frontend role","Attached is the CV and portfolio of a strong React candidate for your open frontend position.",RECRUITMENT
+"Rescheduling panel interview","One of our interviewers had a conflict; could we move your system design interview to Thursday at 2 PM?",RECRUITMENT
+"Summer software engineering internship","I am a final-year computer science student applying for a summer backend internship.",RECRUITMENT
+"Background check authorization","Please complete the background verification consent form so we can finalize your start date.",RECRUITMENT
+"Reference check request for finalist","Could you provide two professional references for your final-stage Data Scientist application?",RECRUITMENT
+"Campus placement recruitment drive","Our university placement cell invites your company to participate in our 2027 hiring drive.",RECRUITMENT
+"Recruiter outreach for Staff Backend role","I came across your GitHub profile and wanted to share an exciting Staff Python Engineer role.",RECRUITMENT
+"Hiring manager feedback on candidate","Please submit your interview scorecard for candidate Alex Rivera before tomorrow's debrief.",RECRUITMENT
+"Job requisition approval for QA Lead","Requesting approval to open a new full-time job requisition for a QA Automation Lead.",RECRUITMENT
+"Offer acceptance confirmation","Thank you for the offer! I have signed the offer letter and look forward to joining on May 4.",RECRUITMENT
+"Application status follow-up","Hello, I interviewed for the DevOps Engineer role last week and wanted to check on next steps.",RECRUITMENT
+"Portfolio and GitHub submission","Here is the link to my FastAPI and Scikit-learn project repository for the ML intern screening.",RECRUITMENT
+"Sourcing agency candidate pipeline","Sharing five pre-screened NLP engineer profiles for your open requisitions.",RECRUITMENT
+"Phone screen availability","I am available Monday and Wednesday between 10 AM and 3 PM for the recruiter phone screen.",RECRUITMENT
+"Compensation expectation discussion","Before moving to the onsite round, could we align on target base salary range?",RECRUITMENT
+"Rejection notification for Junior Analyst","Thank you for interviewing with us; unfortunately we have moved forward with other candidates.",RECRUITMENT
+"Talent acquisition weekly pipeline report","We currently have 14 active candidates in final interviews across three engineering roles.",RECRUITMENT
+"Freelance contractor onboarding inquiry","Are you hiring part-time ML contractors for a 6-month NLP annotation project?",RECRUITMENT
+"Take-home ML assignment submission","Attached is my Jupyter notebook and model evaluation report for the take-home case study.",RECRUITMENT
+"Relocation support for incoming hire","Does the recruitment package include temporary housing for candidates moving from out of state?",RECRUITMENT
+"Hiring panel calibration meeting","Let us meet for 30 minutes to align on rubric criteria for backend engineering interviews.",RECRUITMENT
+"Graduate trainee application","Applying for the 2027 Graduate Software Trainee cohort with my academic resume attached.",RECRUITMENT
+"University career fair booth inquiry","Would your recruiting team like to reserve a booth at our Spring Engineering Career Fair?",RECRUITMENT
+"Candidate withdrawal notice","Thank you for your time during the interviews, but I have accepted another offer.",RECRUITMENT
+"Signed NDA for interview onsite","Please sign the attached candidate non-disclosure agreement prior to your virtual onsite.",RECRUITMENT
+"Shortlisted profiles for Product Manager","Here are three shortlisted candidates ready for first-round product interviews.",RECRUITMENT
+"Course enrollment confirmation CS401","You are officially enrolled in CS401 Applied Machine Learning for the Spring semester.",EDUCATION
+"Final year project review schedule","Review 2 presentations for Final Year CSE Batch 4 are scheduled for Friday at 10 AM.",EDUCATION
+"Assignment submission deadline reminder","Reminder: Lab Assignment 3 on TF-IDF text classification is due tonight at 11:59 PM.",EDUCATION
+"Scholarship application results","Congratulations, you have been awarded the Merit Academic Scholarship for 2026-2027.",EDUCATION
+"University exam timetable published","The end-semester examination timetable for B.Tech Computer Science is now online.",EDUCATION
+"Request for official academic transcript","Please issue two sealed copies of my official university transcript for graduate admissions.",EDUCATION
+"Workshop registration on Transformers","Register now for Saturday's hands-on academic workshop on DistilBERT and NLP pipelines.",EDUCATION
+"Lecture notes and slides uploaded","Week 6 lecture slides and recorded video on Random Forests are available on the LMS.",EDUCATION
+"Research paper review feedback","Your faculty advisor has left comments on Chapter 3 of your thesis draft.",EDUCATION
+"Certification exam score report","You passed the AWS Certified Machine Learning Specialty exam with a score of 860.",EDUCATION
+"Library book due date reminder","Your borrowed textbook Pattern Recognition and Machine Learning is due back in 3 days.",EDUCATION
+"Student LMS portal password help","Students unable to access Moodle course materials should contact the academic IT desk.",EDUCATION
+"Seminar attendance mandatory notice","All third-year engineering students must attend tomorrow's guest lecture on AI ethics.",EDUCATION
+"Course syllabus and grading rubric","Attached is the updated syllabus, textbook list, and exam weightage for Data Mining.",EDUCATION
+"PhD research colloquium invitation","Join the Department of Computer Science colloquium on vector search and embeddings.",EDUCATION
+"Tuition fee payment deadline","Spring semester tuition fees must be cleared by January 15 to avoid late registration fees.",EDUCATION
+"Capstone project guide approval form","Please submit the signed project abstract and guide approval form to the department office.",EDUCATION
+"Online boot camp certificate issued","Download your verified completion certificate for the Python FastAPI Bootcamp.",EDUCATION
+"Lab exam seating arrangement","Check the notice board for your roll number seating arrangement for Friday's lab exam.",EDUCATION
+"Faculty office hours update","Professor Prasad's office hours this week are moved to Thursday 2 PM - 4 PM.",EDUCATION
+"Hackathon registration open for students","Form a team of four students and register for the 24-hour Campus AI Hackathon.",EDUCATION
+"Grade appeal request form","Students seeking re-evaluation of midterm exam papers must submit the form within 7 days.",EDUCATION
+"Study abroad exchange program info","Applications for the Fall semester international student exchange program are now open.",EDUCATION
+"Dissertation defense announcement","All graduate students are invited to attend the thesis defense in Seminar Hall B.",EDUCATION
+"Academic integrity policy reminder","Remember to cite all external datasets and references properly in your project report.",EDUCATION
+"Coursera specialization completion","You have completed all five courses in the Deep Learning Specialization.",EDUCATION
+"Student mentorship program pairing","Meet your assigned faculty mentor during orientation week.",EDUCATION
+"Summer research fellowship call","Undergraduates interested in NLP research can apply for the summer research fellowship.",EDUCATION
+"Midterm exam room change","Please note that CS302 midterm is moved from Room 104 to Auditorium A.",EDUCATION
+"Library database access guide","Use your student email to access IEEE Xplore and ACM Digital Library off campus.",EDUCATION
+"You are now using Gemini","Learn more about what you can do with Gemini across your daily workflows and writing tasks.",GENERAL
+"Office building maintenance this Sunday","Power testing will take place on the third floor this Sunday from 8 AM to 11 AM.",GENERAL
+"Weekly company newsletter digest","Here is your Friday roundup of company news, upcoming milestones, and community highlights.",GENERAL
+"Holiday office closure notice","Please note our offices will be closed on Monday for the public holiday.",GENERAL
+"Team lunch next Wednesday","Let us grab lunch together at 12:30 PM next Wednesday in the main cafeteria.",GENERAL
+"Updated parking permit guidelines","Starting next month, all visitors must register license plates at the front desk.",GENERAL
+"Welcome to our monthly community update","Thank you for subscribing to our monthly product tips and general industry digest.",GENERAL
+"Scheduled network maintenance window","Wi-Fi routers in Building B will reboot briefly at midnight for firmware updates.",GENERAL
+"All-hands town hall meeting link","Join the quarterly all-hands meeting on Friday at 3 PM via the attached video link.",GENERAL
+"Lost umbrella found at reception","A black umbrella was left near the lobby elevators and can be claimed at security.",GENERAL
+"Coffee machine servicing today","The espresso machine on floor 2 is being serviced this afternoon.",GENERAL
+"Quarterly volunteer day sign-up","Sign up to join our community park cleanup event next Saturday morning.",GENERAL
+"Happy birthday wishes from the team","Wishing everyone celebrating birthdays this month a fantastic year ahead!",GENERAL
+"General inquiry about office address","Could you confirm the street address and visitor parking entrance for your headquarters?",GENERAL
+"Reminder to lock workstations","Please remember to lock your computer screen whenever stepping away from your desk.",GENERAL
+"Podcast episode recommendation","Check out this week's episode on modern workflow automation and developer productivity.",GENERAL
+"Thank you for attending our conference","We appreciate you joining us yesterday; session recordings will be shared next week.",GENERAL
+"Office kitchen restock suggestions","Reply with your favorite snacks and tea flavors for next month's pantry order.",GENERAL
+"Change in courier pickup time","Daily outgoing mail pickup is moving from 4:30 PM to 4:00 PM starting Monday.",GENERAL
+"Fire drill scheduled at 11 AM","A routine building evacuation drill will take place tomorrow morning at 11 AM.",GENERAL
+"Weather advisory for commuters","Heavy rain is forecast this evening; please plan your commute safely.",GENERAL
+"Subscription preference confirmation","You are subscribed to receive general platform announcements and release notes.",GENERAL
+"Shared drive folder reorganization","We tidied up the shared archive folders to make templates easier to locate.",GENERAL
+"Guest Wi-Fi password updated","The weekly guest Wi-Fi passphrase has been updated and posted at the reception desk.",GENERAL
+"Year in review highlights","Take a look back at what our community built together over the past twelve months.",GENERAL
+"Meeting room booking etiquette","Please release unused conference room bookings at least 15 minutes in advance.",GENERAL
+"Recycling bins added on all floors","New labeled recycling and compost stations are now available beside every printer.",GENERAL
+"Photos from the annual picnic","Browse the shared album of photos from last weekend's company picnic.",GENERAL
+"General feedback survey","Take two minutes to share general suggestions on how we can improve workplace facilities.",GENERAL
+"Welcome notification from workspace","Your workspace account has been created and is ready for everyday collaboration.",GENERAL
+"Enterprise software quote for 300 users","We want to purchase 300 annual licenses for our global sales organization. Please send pricing.",SALES
+"Product demo request from Acme Corp","Could an account executive schedule a live sales demo of your email automation product?",SALES
+"Discount pricing for annual SaaS contract","What bulk discount applies if we sign a 2-year enterprise sales contract?",SALES
+"Upgrade from Basic to Business plan","We would like to buy additional seats and upgrade our subscription tier today.",SALES
+"Request for commercial sales proposal","Please send your sales deck, enterprise pricing table, and procurement order form.",SALES
+"Shopping deals and product recommendations","Shop smarter with curated product guides, price drops, and seasonal shopping offers.",SALES
+"New partner reseller sales agreement","Our consulting firm wants to resell your SaaS licenses to mid-market clients.",SALES
+"Quote for CRM and email integration add-on","How much does the enterprise integration bundle cost per user per month?",SALES
+"Follow-up on software licensing quote","We reviewed your pricing quote and are ready to finalize the purchase order.",SALES
+"Startup bundle promotional pricing","Claim 25 percent off your first year on our team plan for growing startups.",SALES
+"Request for enterprise volume rate card","Share your tiered pricing schedule for 1,000+ monthly active users.",SALES
+"Demo call for marketing automation suite","Our VP of Sales wants to evaluate your product features and contract pricing.",SALES
+"Purchasing 50 additional user seats","Please generate a sales order form to add 50 seats to our current subscription.",SALES
+"Trial ending soon - upgrade options","Your free trial ends in 3 days; choose a Pro or Enterprise plan to continue.",SALES
+"Custom SLA pricing for financial firm","What is the annual license cost for dedicated cloud hosting and enterprise SLA?",SALES
+"Product inquiry about bulk email campaign tool","We want to buy a license for personalized bulk email campaigns for 20 reps.",SALES
+"Sales proposal for multi-region rollout","Prepare a commercial quote covering North America and EMEA regional teams.",SALES
+"Renewal discount for loyal customers","Lock in your current subscription pricing with an early multi-year renewal offer.",SALES
+"Interested in purchasing API access","Please connect us with sales to discuss commercial pricing for high-volume API calls.",SALES
+"VIP buyer offer on flagship software","Save on annual bundles and unlock priority onboarding when you order this week.",SALES
+"Request for signed vendor sales quote","Our procurement team needs a formal sales quotation before issuing a PO.",SALES
+"Comparing Business vs Enterprise pricing","Can your sales team explain which plan fits a 120-person company best?",SALES
+"Exclusive product launch promotion","Order our new analytics add-on today and get three months free.",SALES
+"Inbound lead: looking for email AI solution","We are looking to buy an AI email management platform for 80 employees.",SALES
+"Channel partner commission tiers","Share your reseller margin structure and co-selling sales incentives.",SALES
+"Quote for onboarding and training package","Include implementation services and licensing fees in the sales proposal.",SALES
+"Annual contract expansion pricing","We acquired a subsidiary and need pricing to double our seat count.",SALES
+"Special Black Friday software deals","Shop top-rated productivity subscriptions at up to 40 percent off.",SALES
+"Customer purchase inquiry for education tier","Do you offer commercial bulk pricing for private training institutes?",SALES
+"Enterprise subscription order confirmation","Please send the finalized sales order so our legal team can sign.",SALES
+"500 Internal Server Error on login","Users in our organization cannot sign in and see a 500 server error.",SUPPORT
+"Dashboard widgets failing to load","After today's deployment, our support team sees blank charts and console errors.",SUPPORT
+"Help resetting MFA for locked user","An employee lost their phone and needs technical support to reset two-factor authentication.",SUPPORT
+"Webhook delivery failing with timeout","Our n8n HTTP Request webhook times out after 30 seconds on every batch.",SUPPORT
+"Bug report: duplicate email notifications","Every incoming support ticket triggers two duplicate email alerts.",SUPPORT
+"Cannot download PDF attachments","Clicking download on email attachments throws a 404 file not found error.",SUPPORT
+"Assistance needed with SAML SSO setup","Our IT admin gets a signature mismatch error when testing Okta SSO login.",SUPPORT
+"CSV import failing on valid rows","Importing customer contacts fails on line 42 with a UTF-8 decoding error.",SUPPORT
+"Search filter not returning recent emails","Searching by sender email skips messages received in the last 24 hours.",SUPPORT
+"Support ticket #7712 status update","Following up on our open bug ticket regarding PostgreSQL connection drops.",SUPPORT
+"Mobile app freezes when replying","On iOS 19, tapping reply causes the email composer to freeze.",SUPPORT
+"API returning 422 validation error","Can technical support check why our JSON payload fails schema validation?",SUPPORT
+"Broken pagination on inbox table","Clicking page 2 in the email table reloads page 1 instead.",SUPPORT
+"Need help restoring archived emails","A support agent accidentally deleted a folder; please help restore from backup.",SUPPORT
+"Slow query performance in search","Full-text email search takes over 20 seconds to return results.",SUPPORT
+"Password reset email expired immediately","Every password reset link I generate says token expired on first click.",SUPPORT
+"Error configuring SMTP outbound relay","Our support desk gets authentication failed when sending replies via SMTP.",SUPPORT
+"Notifications stuck in pending queue","Scheduled alerts from yesterday are still queued and not delivered.",SUPPORT
+"UI layout broken on Safari browser","Buttons overlap in the compose modal when using Safari on macOS.",SUPPORT
+"Help troubleshooting Docker container crash","Our FastAPI service exits with code 137 when processing large email batches.",SUPPORT
+"Missing permissions for team admin","Despite having admin role, I cannot edit team categories in settings.",SUPPORT
+"TLS handshake failure on webhook","Our endpoint rejects incoming webhook calls due to cipher mismatch.",SUPPORT
+"Bug: calendar invite timezone off by 5 hours","Meetings extracted from emails appear in UTC instead of local time.",SUPPORT
+"Customer support needed for API key rotation","How do we rotate API credentials without causing downtime for integrations?",SUPPORT
+"Export button unresponsive in Chrome","Clicking export report in the analytics tab produces no network request.",SUPPORT
+"Attachment preview showing blank page","Uploaded DOCX and PDF previews render as blank white frames.",SUPPORT
+"Auto-reply rule triggering on bounce mails","Our support auto-responder is looping on automated bounce notifications.",SUPPORT
+"Need diagnostic logs for ticket #8104","Please inspect server logs from 14:20 UTC for failed email ingestion.",SUPPORT
+"Feature bug: dark mode hides input borders","Form fields disappear against the dark background in Firefox.",SUPPORT
+"Troubleshoot database pool exhaustion","Seeing PoolTimeout errors under concurrent API requests; please advise.",SUPPORT
+"Monthly invoice #9012 payment due","Attached is invoice #9012 for $2,400 due on November 30 via ACH or wire.",FINANCE
+"Expense reimbursement claim approved","Your finance reimbursement request for $315.80 has been approved for payout.",FINANCE
+"Q4 corporate tax filing summary","Accounting uploaded the quarterly VAT and corporate tax return documents.",FINANCE
+"Accounts payable remittance advice","We processed ACH payment #55192 for $8,900 covering three vendor invoices.",FINANCE
+"Overdue invoice final payment notice","Invoice #3310 for $5,100 is 30 days overdue; please remit payment immediately.",FINANCE
+"Annual budget approval for Q1","Finance approved the revised $120,000 operational budget for next quarter.",FINANCE
+"Purchase order PO-8821 issued","Please reference purchase order PO-8821 on all upcoming billing invoices.",FINANCE
+"Credit note for billing overcharge","Finance issued a credit memo of $450.00 to adjust last month's invoice.",FINANCE
+"Payroll wire funding authorization","Approve today's payroll bank transfer totaling $92,400 by 2 PM.",FINANCE
+"Request for updated vendor W-9 form","Accounting requires your signed W-9 and ACH routing form before releasing payment.",FINANCE
+"Corporate credit card expense audit","Submit missing itemized receipts for October travel charges to accounting.",FINANCE
+"Billing receipt for invoice #6619","Payment of $1,250.00 has been received; your official tax receipt is attached.",FINANCE
+"Quarter-end financial close reminder","All journal entries, accruals, and ledger reconciliations are due Friday.",FINANCE
+"Refund issued for duplicate charge","We refunded $699.00 back to your corporate Visa card; allow 3 business days.",FINANCE
+"Bank statement reconciliation report","Accounting flagged a $140.00 discrepancy in Tuesday's merchant settlement.",FINANCE
+"Capex request for cloud infrastructure","Submitting $22,000 capital expenditure approval form to finance committee.",FINANCE
+"Quarterly audit documentation request","External finance auditors need copies of Q2 bank statements and invoices.",FINANCE
+"Invoice discrepancy on unit pricing","Vendor invoice #4401 billed $95 per unit instead of the contracted $80 rate.",FINANCE
+"Petty cash ledger submission","Branch accountants must upload signed petty cash reconciliation sheets.",FINANCE
+"Subscription billing payment failed","Your automatic monthly invoice charge failed; please update billing card.",FINANCE
+"Tax exemption certificate renewal","Attach our updated state tax exemption certificate to your billing account.",FINANCE
+"Accounts receivable weekly aging summary","Review customer balances past 60 days in the attached AR aging spreadsheet.",FINANCE
+"Wire transfer settlement confirmation","International GBP to USD wire payment of $18,200 settled this morning.",FINANCE
+"Department cost center budget transfer","Reallocate $6,000 from marketing cost center 102 to events cost center 108.",FINANCE
+"Annual liability insurance invoice","Premium invoice for $4,800 corporate insurance policy is due December 15.",FINANCE
+"Cash flow and runway forecast Q1","Finance shared the updated quarterly cash flow model and burn rate report.",FINANCE
+"Request for net-60 invoice terms","Can accounts receivable grant net-60 payment terms on PO-9904?",FINANCE
+"Dividend payout schedule Q4","Quarterly shareholder dividend notices have been published by treasury.",FINANCE
+"Vendor onboarding bank verification","Confirm vendor IBAN and SWIFT details in the accounts payable system.",FINANCE
+"Receipt upload for travel per diem","Upload hotel and flight invoices to complete your finance expense report.",FINANCE
+"Annual paid leave application","Hi HR, please approve my 4-day PTO leave request from January 6 to January 9.",HR
+"Health and dental benefits enrollment","Open enrollment for employee medical insurance ends Friday in the HR portal.",HR
+"Updated hybrid and WFH HR policy","Review the revised remote work policy and core office hours in the handbook.",HR
+"2026 annual performance review cycle","Complete your employee self-appraisal and manager feedback before November 30.",HR
+"New employee HR onboarding forms","Please sign your tax forms, NDA, and direct deposit paperwork before day one.",HR
+"Mandatory HR ethics and safety training","All staff must finish the workplace compliance and anti-harassment module.",HR
+"Maternity and paternity leave inquiry","Share the HR eligibility rules and forms for paid parental leave.",HR
+"Calling in sick today","I am unwell with a migraine and taking a paid sick day today.",HR
+"Employee recognition awards voting","Nominate colleagues for Q4 HR Excellence Awards by next Wednesday.",HR
+"Extra wellness PTO days added","HR added two paid mental wellness days to every employee's leave balance.",HR
+"Year-end W-2 tax form download","Employees can now download W-2 payroll tax forms from HRIS.",HR
+"Scheduling HR exit interview","Book a 30-minute exit interview with People Operations prior to Friday.",HR
+"Home office ergonomics stipend claim","Submit receipts up to $300 under the HR ergonomic equipment benefit.",HR
+"Confidential HR workplace consultation","Requesting a private HR meeting to discuss team conflict and support.",HR
+"Promotion and compensation letter","HR has issued your official promotion letter to Lead Engineer.",HR
+"Official 2027 public holiday calendar","View the approved paid company holiday schedule published by HR.",HR
+"Employee relocation benefits guide","Review housing and moving reimbursement caps in the HR relocation policy.",HR
+"Dependent coverage update on insurance","How do I add my newborn child to my HR group health insurance plan?",HR
+"90-day probation review completed","Your manager and HR finalized your successful probation evaluation.",HR
+"Employee referral bonus payout notice","Your $1,500 HR referral bonus will appear on Friday's paycheck.",HR
+"Sabbatical leave policy details","Employees with 5 years of tenure qualify for 4 weeks of paid HR sabbatical.",HR
+"Employee handbook acknowledgment due","Sign the annual code of conduct acknowledgment in the HR portal.",HR
+"Monthly fitness stipend reimbursement","Upload your gym membership invoice to claim your HR wellness allowance.",HR
+"Replacement office access badge","Lost my building keycard; requesting HR and facilities issue a new badge.",HR
+"Employment verification letter request","Need an HR letter confirming my job title and salary for a mortgage.",HR
+"People manager coaching session","HR is running an interactive coaching workshop for all department leads.",HR
+"Update emergency contact in HRIS","Verify your home address and emergency contact numbers in Workday.",HR
+"Approved flexible schedule request","HR approved your adjusted 7 AM - 3 PM core working hours.",HR
+"5-year work anniversary celebration","Join HR in congratulating team members reaching five years with us.",HR
+"Overtime approval policy reminder","Hourly employees must log overtime pre-approvals with HR and supervisors.",HR
+"Resume submission for Python Engineer","Please find my CV attached for the Senior FastAPI Backend Developer job opening.",RECRUITMENT
+"Technical interview invite - Data Scientist","We would love to schedule a 60-minute technical interview with our hiring panel.",RECRUITMENT
+"Coding challenge link for Backend role","Complete the 90-minute coding test on CoderPad before Sunday evening.",RECRUITMENT
+"Official employment offer letter","Congratulations! Attached is your formal job offer package for the ML Engineer role.",RECRUITMENT
+"Shortlisted candidate profiles attached","Sharing three screened senior React developer resumes for your open job req.",RECRUITMENT
+"Reschedule hiring manager interview","Could we move my second-round interview to Friday at 11 AM?",RECRUITMENT
+"Summer ML engineering internship application","Applying for the Summer 2027 Machine Learning Intern position; resume attached.",RECRUITMENT
+"Pre-employment background check form","Sign the background screening authorization to finalize your hiring start date.",RECRUITMENT
+"Candidate reference check request","Please share contact info for two past managers for final hiring verification.",RECRUITMENT
+"Hiring pipeline sync for Q1 roles","Reviewing open requisitions, candidate scorecards, and offer conversion rates.",RECRUITMENT
+"Recruiter outreach: Staff ML Engineer","Reaching out about a Staff AI Engineer opening on our NLP platform team.",RECRUITMENT
+"Interview scorecard feedback reminder","Hiring interviewers must submit candidate evaluation notes by 5 PM today.",RECRUITMENT
+"Approval for new DevOps job posting","Requesting sign-off to publish the Senior Site Reliability Engineer job listing.",RECRUITMENT
+"Signed job offer acceptance","I am excited to accept the offer and have uploaded the signed employment contract.",RECRUITMENT
+"Follow-up on interview status","Checking in on hiring timeline after my final onsite interview last Tuesday.",RECRUITMENT
+"GitHub portfolio for ML screening","Here are my NLP and Scikit-learn project links for the technical recruiter review.",RECRUITMENT
+"Staffing agency candidate batch","Attached are four vetted candidate CVs for your open QA Automation role.",RECRUITMENT
+"Availability for recruiter phone screen","I am free Tuesday and Thursday afternoons for an initial 20-minute recruiter call.",RECRUITMENT
+"Salary expectations for Lead role","Confirming target base compensation range ahead of final executive interview.",RECRUITMENT
+"Interview outcome update","Thank you for interviewing; we have selected another candidate for this job opening.",RECRUITMENT
+"Weekly talent acquisition metrics","Recruiting conducted 18 phone screens and extended 3 job offers this week.",RECRUITMENT
+"Part-time NLP contractor hiring","Are you recruiting freelance ML annotators for next quarter's hiring sprint?",RECRUITMENT
+"Take-home coding assignment attached","Submitting my completed ML classification solution for the interview task.",RECRUITMENT
+"Candidate relocation package question","Does the job offer include relocation assistance for out-of-state hires?",RECRUITMENT
+"Hiring calibration meeting invite","Aligning interview panel rubrics for upcoming backend engineer candidates.",RECRUITMENT
+"Entry-level trainee job application","Applying for the Graduate Software Engineer job opening with my CV attached.",RECRUITMENT
+"Recruiting booth at engineering fair","Confirming our talent acquisition team's booth reservation for hiring day.",RECRUITMENT
+"Candidate declining job offer","Thank you for the offer, though I have decided to accept another role.",RECRUITMENT
+"Interview NDA signature required","Sign the candidate non-disclosure agreement before your technical panel.",RECRUITMENT
+"Finalist shortlist for Product role","Three top candidates passed the case study and are ready for final interviews.",RECRUITMENT
+"Enrollment confirmed for CS502 NLP","You are registered for CS502 Natural Language Processing this semester.",EDUCATION
+"Final year capstone review presentation","CSE Batch 4 project review slides must be presented to faculty on Friday.",EDUCATION
+"Homework assignment 4 due tonight","Submit your Python Jupyter notebook for Assignment 4 on Moodle by midnight.",EDUCATION
+"Merit scholarship award notification","You have been selected for the Dean's Academic Merit Scholarship.",EDUCATION
+"Final semester exam schedule released","Check the academic portal for B.Tech computer science exam dates and halls.",EDUCATION
+"Official transcript request processed","Two sealed copies of your university grade transcript are ready for pickup.",EDUCATION
+"Academic workshop on Hugging Face","Register for Saturday's student workshop on DistilBERT and vector embeddings.",EDUCATION
+"Week 7 lecture slides uploaded","Download lecture notes and recorded video on Logistic Regression from LMS.",EDUCATION
+"Thesis advisor feedback on draft","Your professor added review comments to Chapter 2 of your dissertation.",EDUCATION
+"AWS certification exam passed","Congratulations on passing the AWS Machine Learning certification exam.",EDUCATION
+"Library textbook return notice","Return Introduction to Statistical Learning to the campus library by Friday.",EDUCATION
+"Moodle student portal access help","Reset your academic LMS password at the university student helpdesk.",EDUCATION
+"Mandatory department guest seminar","All third-year students must attend tomorrow's seminar on ethical AI.",EDUCATION
+"Updated syllabus and exam weightage","Download the revised semester syllabus and grading rubric for Data Mining.",EDUCATION
+"Graduate research colloquium talk","Join the Computer Science department colloquium on semantic search.",EDUCATION
+"Semester tuition payment reminder","Clear Spring tuition fees via the student portal before January 20.",EDUCATION
+"Project guide approval form submission","Submit the signed final-year project abstract form to your academic guide.",EDUCATION
+"Certificate of course completion","Download your verified certificate for completing the FastAPI Bootcamp.",EDUCATION
+"Lab practical exam room list","Check your student roll number for Friday's machine learning lab exam.",EDUCATION
+"Professor office hours rescheduled","Dr. Rao's student advising hours moved to Wednesday 3 PM - 5 PM.",EDUCATION
+"Student AI hackathon team registration","Register your four-student team for the annual university hackathon.",EDUCATION
+"Exam paper re-evaluation form","Submit grade appeal requests to the examination cell within 5 days.",EDUCATION
+"Semester exchange program applications","Apply for the Fall international university study abroad program.",EDUCATION
+"PhD thesis defense announcement","Attend next week's doctoral dissertation defense in Auditorium B.",EDUCATION
+"Academic citation policy reminder","Follow IEEE citation guidelines in all term papers and project reports.",EDUCATION
+"Deep Learning Specialization completed","You earned your verified online specialization certificate.",EDUCATION
+"Faculty mentor assignment for freshmen","Meet your assigned academic advisor during orientation week.",EDUCATION
+"Undergraduate summer research grant","Apply for the funded summer NLP research fellowship in the CS department.",EDUCATION
+"Classroom change for CS301 lecture","CS301 lecture on Tuesday moves to Lecture Hall 204.",EDUCATION
+"IEEE Xplore campus library access","Log in with your .edu student credentials to read research journals.",EDUCATION
+"You are now using Gemini","Explore how Gemini helps summarize notes, draft messages, and organize daily tasks.",GENERAL
+"Sunday electrical maintenance notice","Building power testing runs Sunday 7 AM to 10 AM on floors 2 and 3.",GENERAL
+"Friday company newsletter roundup","Catch up on team highlights, upcoming events, and general announcements.",GENERAL
+"Public holiday office closure","All offices will remain closed Monday for the national holiday.",GENERAL
+"Casual team lunch this Thursday","Join colleagues at 12:30 PM Thursday in the main cafeteria.",GENERAL
+"Visitor parking registration update","Guests must register vehicle plates at reception starting next month.",GENERAL
+"Monthly community digest newsletter","Thank you for reading our monthly community news and general updates.",GENERAL
+"Overnight Wi-Fi router reboot","Building Wi-Fi routers will restart briefly at 1 AM for routine updates.",GENERAL
+"Quarterly all-hands meeting invite","Join Friday's company-wide town hall at 3 PM via video link.",GENERAL
+"Found keys at building security","A set of car keys was turned in at the ground-floor security desk.",GENERAL
+"Cafeteria espresso machine maintenance","The coffee machine on floor 2 will be cleaned from 2 PM to 3 PM.",GENERAL
+"Saturday community cleanup sign-up","Sign up to volunteer for next Saturday's neighborhood park cleanup.",GENERAL
+"Monthly birthday celebration notice","Join us in Lounge A at 4 PM to celebrate this month's birthdays.",GENERAL
+"Headquarters street address inquiry","Confirming our main office address and visitor entrance directions.",GENERAL
+"Desk security reminder","Remember to lock your laptop screen when stepping away from your workstation.",GENERAL
+"Recommended engineering podcast","Listen to this week's podcast episode on building resilient APIs.",GENERAL
+"Conference attendance thank-you note","Thanks for attending yesterday's summit; slides will be shared next week.",GENERAL
+"Office snack and tea preferences","Vote for your favorite pantry snacks for next month's order.",GENERAL
+"Mailroom courier pickup schedule","Outgoing mail pickup moves to 4:00 PM daily starting Monday.",GENERAL
+"Morning building fire drill notice","A routine evacuation drill is scheduled tomorrow at 10:30 AM.",GENERAL
+"Evening storm weather advisory","Heavy rain expected tonight; please commute safely.",GENERAL
+"Email digest subscription confirmed","You are subscribed to general product updates and release notes.",GENERAL
+"Shared drive archive cleanup","Old template folders in the shared drive were organized into Archives.",GENERAL
+"Weekly guest Wi-Fi passphrase","This week's visitor Wi-Fi password is posted at the reception desk.",GENERAL
+"Annual year-in-review summary","Look back at milestones our community achieved over the past year.",GENERAL
+"Conference room booking etiquette","Cancel unused room reservations at least 15 minutes beforehand.",GENERAL
+"New compost stations near printers","Labeled recycling and compost bins are installed on every floor.",GENERAL
+"Company picnic photo album","View photos from last Saturday's outdoor family picnic.",GENERAL
+"Workplace facilities feedback survey","Share general suggestions on office seating and lighting.",GENERAL
+"Workspace account ready","Your general collaboration workspace account has been activated.",GENERAL

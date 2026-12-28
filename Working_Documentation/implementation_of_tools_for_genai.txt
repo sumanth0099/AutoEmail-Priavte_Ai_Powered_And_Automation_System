@@ -1,0 +1,55 @@
+Frontend --->JSON web token ----> Chatbot----->Backend ---->gets request from chatbot api with prompt in json format
+---> we send that prompt to gen ai model ---> models decides whether it is single action or multi action prompt based on available functions
+---> if this actions can't be performed with available function then sends user a msg that currently this action require multiple action at a time which are still need to be implemented so break ur requirement into single action and give me prompt
+---> users gives single action prompt ---> using json web token gets data and also performs actions
+
+
+
+
+DISPLAY_ACTION
+
+Grid
+get_emails-->get details with filters sender, date, read status and category,etc 
+(Better to provide a filtering grid)
+
+
+
+search_mail_using_keywords
+search_emails --->semantic search (using user entered prompt)
+get_particular_email_details --->Get the complete details of a particular email.
+
+
+Chatbot
+summarize_email--->Using message_id
+
+create_email_with_time_to_send
+
+
+get_emails_with_specific_priority-->Retrieve emails based on high, medium or low priority'
+
+get_particular_team_emails_statistics---->Retrieve emails assigned to a particular team.
+get_phishing_emails_statistics
+assign_email_to_team--->can be used if email is not assigned properly
+change_status_to_completed
+delete_particular_mail
+
+Need to implement as API
+get_email_statistics--->need to implement as api
+
+
+
+send_single_mail
+send_bulk_mails
+
+
+
+
+API CREATION
+
+update_email_status-->Read / Unread ---->need to create an api
+
+
+
+
+DASHBOARD
+get_email_statistics-->Get email counts, unread counts and other statistics for employees

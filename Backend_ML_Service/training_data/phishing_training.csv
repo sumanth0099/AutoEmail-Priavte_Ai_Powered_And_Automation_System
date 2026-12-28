@@ -1,0 +1,494 @@
+subject,body,is_phishing
+"Shop smarter with ChatGPT","Find the right product faster. ChatGPT Shopping made simple.",0
+"You are now using Gemini","Learn more about what you can do with Gemini.",0
+"Enterprise pricing quote request","Hi team, please share an annual pricing quote for 100 seats on the Business plan.",0
+"Invoice #INV-2026-104 attached","Please find attached your official monthly invoice for October software services, payable via our billing portal.",0
+"Interview invitation for Backend Engineer","We would love to invite you to a 45-minute technical interview on Thursday via Google Meet.",0
+"Annual leave request approved","Your PTO request for December 21 through December 25 has been approved in Workday.",0
+"Assignment 3 submission reminder","Reminder that Lab Assignment 3 is due Friday at 11:59 PM on the university LMS.",0
+"Ticket #4821 resolved","Our support engineer fixed the CSV export timeout issue. Let us know if anything else comes up.",0
+"Weekly engineering sprint notes","Attached are the sprint velocity metrics and next week's architecture review agenda.",0
+"Open enrollment reminder from HR","Health insurance open enrollment closes on November 15. Review plan options inside the HR portal.",0
+"GitHub pull request review requested","Alex requested your review on pull request #84 in the autoemail-ml repository.",0
+"Quarterly financial close schedule","Department managers should submit final accrual sheets by Monday at 5 PM.",0
+"Course syllabus for CS401","Professor Prasad uploaded the updated syllabus and reading schedule for Applied Machine Learning.",0
+"Scheduled server maintenance notice","Planned database maintenance will run Sunday from 02:00 to 03:00 UTC.",0
+"Welcome to the company newsletter","Catch up on this week's announcements, team milestones, and upcoming town hall.",0
+"Purchase order PO-3312 approved","Finance approved your hardware purchase order for two development monitors.",0
+"Your flight itinerary confirmation","Thank you for booking. Your boarding pass and trip receipt are available in the airline app.",0
+"Meeting agenda for Tuesday sync","Let us review Q1 customer onboarding metrics and support response times.",0
+"Cloud infrastructure usage summary","Monthly PostgreSQL and compute usage stayed within budget this billing cycle.",0
+"Password changed confirmation","Your password was updated successfully from your verified office device. If you recognize this activity, no action is needed.",0
+"API documentation updated","We added new request examples for the /process-emails endpoint in our developer docs.",0
+"Candidate resume for QA role","Attached is the resume and portfolio for a shortlisted QA automation candidate.",0
+"Expense reimbursement processed","Your $240 travel reimbursement has been sent via direct deposit and will arrive in 2 business days.",0
+"University exam timetable posted","Check the official student portal for final exam dates and room assignments.",0
+"New comment on shared design doc","Grace left two comments on the AutoEmail architecture specification.",0
+"Subscription renewal confirmation","Your annual domain registration renewed automatically using your saved payment method.",0
+"Volunteer day sign-up sheet","Join us next Saturday morning for our local community park cleanup.",0
+"Library book return reminder","Your borrowed copy of Pattern Recognition and Machine Learning is due next Monday.",0
+"Workshop invitation: Intro to FastAPI","Register via the university portal for Saturday's hands-on backend workshop.",0
+"Billing receipt for order #9920","Thank you for your payment of $149.00. Your itemized receipt is attached.",0
+"Holiday closure schedule","Our offices will be closed on Monday for the national holiday.",0
+"Security training completion notice","Thank you for completing your annual cybersecurity awareness module.",0
+"Offer letter for Machine Learning Intern","Congratulations! Please review the attached internship offer details and contact HR with questions.",0
+"Database backup completed","Nightly snapshot of email_system completed successfully with zero errors.",0
+"Team lunch RSVP","Let us know by Tuesday if you are joining the team lunch at the cafeteria.",0
+"Demo follow-up from yesterday","Thanks for joining the walkthrough; attached is the slide deck we presented.",0
+"Performance review cycle open","Please complete your self-evaluation in the HR system before November 30.",0
+"Student hackathon registration","Form a team of up to four students and submit your abstract before Friday.",0
+"Monthly payroll summary ready","View your pay stub securely by logging into your standard payroll portal.",0
+"Docker build pipeline succeeded","CI build #512 passed all unit tests and pushed the latest container image.",0
+"Customer feedback summary Q3","Overall support satisfaction increased to 94 percent this quarter.",0
+"Webinar recording now available","Watch the replay of yesterday's session on vector embeddings and search.",0
+"Relocation policy document","Here is the official HR relocation allowance guide you requested.",0
+"Tax form W-2 available","Your annual tax statement can be downloaded from your employee portal.",0
+"Research paper draft feedback","Your advisor added notes on methodology and evaluation metrics in Chapter 4.",0
+"Office maintenance notice","Elevators in the west wing will undergo routine inspection tomorrow afternoon.",0
+"Product roadmap Q1 preview","Preview upcoming workflow automation features planned for next quarter.",0
+"Vendor W-9 submitted","Thank you for uploading your updated W-9 to our procurement system.",0
+"Reference check completed","All candidate reference calls for the Data Analyst position are complete.",0
+"Campus placement schedule","Company technical interviews will begin at 9:30 AM in Placement Hall 1.",0
+"Your credit card statement is ready","View your monthly statement anytime by opening your banking app directly.",0
+"Support ticket follow-up","Checking whether the SSO configuration fix resolved your team's login issue.",0
+"Conference badge pickup details","Bring a photo ID to the registration desk on Tuesday morning to collect your pass.",0
+"Pantry snack suggestions","Reply with snack requests for next month's office kitchen order.",0
+"Internship certificate ready","Your summer internship completion certificate has been signed and attached.",0
+"Analytics report exported","Your requested weekly email volume CSV report is ready for download.",0
+"Legal NDA countersigned","Attached is the fully executed mutual non-disclosure agreement.",0
+"Sprint retrospective notes","Action items from today's retrospective have been added to Jira.",0
+"Scholarship disbursement notice","Your semester scholarship credit has been applied to your student account.",0
+"Welcome to your new team","We are excited to have you join the engineering department on Monday.",0
+"Two-factor authentication enabled","You successfully enabled hardware security keys on your company account.",0
+"Quarterly budget variance review","Please review the Q3 cloud hosting line items ahead of Wednesday's finance meeting.",0
+"Student project presentation order","Team presentation slots for Friday morning have been shared on the department notice board.",0
+"New hire orientation agenda","Join HR at 10 AM in Conference Room A for welcome coffee and equipment pickup.",0
+"PostgreSQL schema notes updated","We finalized the column definitions for the emails table in our internal engineering wiki.",0
+"Customer onboarding call summary","Thank you for meeting today; our next check-in is scheduled for next Thursday.",0
+"Annual audit readiness checklist","Internal accounting will collect signed expense logs through the end of the month.",0
+"Software license seat allocation","We assigned 10 additional Figma editor seats to the product design group.",0
+"Course reading list Week 4","Download the PDF research papers on DistilBERT and sentence embeddings from Moodle.",0
+"IT equipment return reminder","Please return loaner conference microphones to the IT desk before Friday afternoon.",0
+"Vendor payment confirmation ACH-882","Finance completed ACH settlement for invoice 3102 per our standard net-30 terms.",0
+"Team offsite travel guidelines","Book flights and hotel accommodations through the official corporate travel portal.",0
+"GitHub Dependabot weekly summary","Two minor library updates were opened as pull requests in your repository.",0
+"Campus library extended hours","The central engineering library will stay open until midnight during final exam week.",0
+"Release notes for v1.4.0","Version 1.4.0 adds batched sentence embedding support and improved logging.",0
+"Updated office visitor badge policy","Visitors should sign in at the ground-floor reception desk upon arrival.",0
+"Faculty feedback on project abstract","Dr. Prasad approved the problem statement and recommended adding stratified metrics.",0
+"Monthly health and wellness newsletter","Read tips on desk ergonomics, hydration, and managing screen fatigue.",0
+"Request for SaaS security questionnaire","Could your compliance team share your standard SOC 2 summary with our procurement group?",0
+"Payroll calendar for 2027","Biweekly payroll processing dates for the upcoming year are now published on the intranet.",0
+"URGENT: Your account has been suspended verify now","Dear user, unusual activity was detected. Click http://secure-verify-login.tk immediately to verify your password or lose access in 24 hours.",1
+"Immediate Action Required: Mailbox 99% full","Your Microsoft 365 mailbox will be deleted today. Re-authenticate your username and password at http://o365-quota-reset.ru now.",1
+"Bank Alert: Unauthorized wire transfer of $4,850","We froze your bank account due to suspicious activity. Confirm your PIN, SSN, and online banking password at http://chase-verify-portal.xyz.",1
+"Confidential task from CEO - Urgent","Are you at your desk? I am in a meeting and need you to purchase 5 Apple gift cards worth $500 each immediately and email the codes.",1
+"Claim your unclaimed IRS tax refund $1,420","You are eligible for an immediate government tax refund. Enter your bank account and card CVV at http://irs-refund-claim-now.info.",1
+"HR Notice: Mandatory salary adjustment form","All employees must log in via http://payroll-update-sso.biz within 2 hours to confirm bank routing details or salary will be delayed.",1
+"Your PayPal account is permanently limited","Update your credit card and billing password immediately at http://paypal-resolution-center.cc to restore funds.",1
+"DHL Express: Package delivery failed - pay fee","Your parcel is held at customs. Pay the $2.99 redelivery fee using your credit card at http://dhl-track-fee.top today.",1
+"Security Warning: Your password expires in 1 hour","Click http://corp-password-keep.ml to keep your existing password and avoid automatic account termination.",1
+"You have won a $1,000 Amazon gift card!","Congratulations selected winner! Claim your prize immediately by entering shipping and card details at http://amazon-prize-winner.vip.",1
+"Action Needed: DocuSign document pending urgent wire","CEO shared an urgent confidential wire transfer document. Sign in with your corporate email password at http://docusign-auth-viewer.xyz.",1
+"Apple ID locked due to suspicious sign-in","Your Apple ID was used in Moscow. Verify your identity and card number immediately at http://appleid-unlock-support.com.",1
+"Netflix billing failed - update payment now","Your membership is suspended. Enter your debit card number and PIN at http://netflix-billing-renew.pw within 12 hours.",1
+"Shared Voicemail Attachment (02:14) - Open HTML","You have a new confidential voice message from HR. Open the attached voicemail_play.html and enter your Microsoft credentials.",1
+"Urgent Wire Transfer Change - Vendor Bank Update","Please disregard previous bank details and wire all pending invoices to our new offshore account immediately. Reply confidentially.",1
+"Google Workspace Admin: Account deactivation warning","Failure to validate your Gmail login credentials at http://google-security-check.club will result in permanent deletion.",1
+"Crypto Wallet Recovery Alert: Sync Now","Your wallet synchronization failed. Enter your 12-word recovery seed phrase at http://metamask-restore-help.io immediately.",1
+"COVID / Government Relief Grant Approved","You have been pre-approved for a $7,500 grant. Submit your national ID and bank routing number to claim funds today.",1
+"IT Helpdesk: Mandatory MFA migration link","All staff must re-register MFA tokens at http://it-mfa-portal-login.net before 5 PM or corporate email will be wiped.",1
+"Invoice Overdue - Legal Action Notice","Download the attached urgent_invoice_8812.xlsm and enable macros immediately to view legal court summons.",1
+"LinkedIn: 4 recruiters viewed your profile - login","Confirm your LinkedIn password at http://linkedin-msg-verify.org to unlock hidden job offers.",1
+"FedEx Delivery Exception: Confirm address","Your package cannot be delivered. Verify your home address and credit card at http://fedex-redeliver-check.co.",1
+"Adobe Sign: Urgent Salary Bonus Agreement","Open the secure document at http://adobe-bonus-sign.xyz using your corporate username and password.",1
+"Final Notice: Domain suspension in 2 hours","Your company domain will be deactivated unless you pay renewal fees via http://domain-billing-alert.ru.",1
+"Zoom Cloud Recording Available - Sign In","You missed an executive meeting. Log in with your company email password at http://zoom-recording-auth.top to watch.",1
+"Wells Fargo Fraud Alert: Verify Card Now","Unusual ATM withdrawal detected. Confirm your full 16-digit card number and CVV at http://wellsfargo-fraud-help.ws.",1
+"Tax Audit Notification - Immediate Response","Government tax agency opened an investigation. Send W-2 copies and SSN immediately to tax.compliance.dept@gmail.com.",1
+"Important: HR Layoff List Confidential","Click here to verify if your department is affected by logging into http://hr-internal-notice.tk.",1
+"Spotify Premium Payment Declined","Update your Visa/Mastercard details at http://spotify-renew-card.info to prevent account closure.",1
+"Microsoft Teams: Missed 3 private messages","Sign in at http://teams-chat-viewer.cf to read encrypted messages from your manager.",1
+"Congratulations! Inheritance Fund $2.5 Million","Dear beneficiary, a deceased relative left $2,500,000. Reply with passport copy and $350 processing fee.",1
+"Dropbox: Large confidential file shared","Click http://dropbox-secure-docs.ml and enter your email password to decrypt the financial report.",1
+"Verify your university student email today","Student IT will deactivate your mailbox unless you submit your login password at http://edu-mail-keep.xyz.",1
+"Urgent CEO Request: Change payroll direct deposit","Hi, I need my direct deposit routing number updated immediately before today's payroll cutoff. Can you change it now without calling?",1
+"Stripe Account Restricted - Verify Identity","Your merchant payouts are paused. Upload passport and enter secret API keys at http://stripe-verify-payout.cc.",1
+"Amazon Order #441-99182-1192 Charged $899","Did you buy an iPhone? If not, call our toll-free fraud desk or cancel at http://amzn-order-cancel.vip immediately.",1
+"Security Breach: Reset your GitHub token now","Click http://github-token-security.ru and enter your password and 2FA code to secure your repositories.",1
+"WeTransfer: 4 files ready for download","Your invoice files expire in 1 hour. Log in with your email password at http://wetransfer-login-doc.top.",1
+"Electricity Disconnection Notice Today","Your utility bill is unpaid and power will be shut off in 3 hours. Pay instantly via Bitcoin or card at http://power-bill-pay.ws.",1
+"OneDrive Document Shared: Q4 Layoffs","Sign in with your corporate credentials at http://onedrive-sharepoint-auth.tk to view the spreadsheet.",1
+"Urgent: Re-confirm your Slack SSO login","Workspace session expired. Enter your corporate password at http://slack-sso-verify.info.",1
+"Free iPhone 16 Pro Survey Reward","Complete a 10-second survey and pay $1.95 shipping with your credit card at http://reward-claim-mobile.biz.",1
+"Norton Antivirus Auto-Renewal $499.99","Your card was charged $499.99. Call +1-800-555-0199 immediately to install remote support software for a refund.",1
+"Bank of America: Unusual login blocked","Restore online banking access by confirming your ATM PIN and password at http://bofa-secure-restore.club.",1
+"Government Toll Violation Unpaid $6.50","Pay your overdue highway toll immediately at http://toll-ezpass-pay.top to avoid license suspension.",1
+"HR Benefits Bonus Claim Expiring Tonight","Claim your $500 wellness bonus by submitting your banking login at http://hr-bonus-portal.ml.",1
+"Urgent: Update your SSH & VPN credentials","Network team requires immediate VPN password validation at http://vpn-corp-auth.ru.",1
+"Instagram Copyright Violation Notice","Your account will be permanently deleted in 24 hours. Appeal with your password at http://ig-appeal-help.cc.",1
+"McAfee Subscription Expired - System at Risk","Your PC is infected with 5 trojans! Click http://mcafee-renew-scan.xyz to pay and remove threats.",1
+"Fake Payment Confirmation - Click to Cancel","You sent $1,250 via Zelle. Cancel this unauthorized transfer immediately at http://zelle-refund-secure.pw.",1
+"Urgent Wire Instructions from CFO","Please process a confidential acquisition wire of $48,000 today and do not discuss with anyone else.",1
+"Mailbox Storage Exceeded - Action Required","Incoming emails are being rejected. Upgrade free quota by logging into http://webmail-quota-fix.tk.",1
+"WhatsApp Web Security Verification","Verify your phone number and 6-digit SMS code at http://whatsapp-verify-web.info to avoid suspension.",1
+"IRS Electronic Filing Rejected","Re-submit your SSN, DOB, and bank account details immediately at http://irs-efile-fix.biz.",1
+"Urgent: Verify your corporate Okta token","Your Okta access expires tonight. Validate password and push code at http://okta-corp-verify.top.",1
+"Post Office: Incomplete address for parcel","Update your address and pay $1.50 fee at http://usps-package-track.cc within 24 hours.",1
+"Confidential Merger Document - Sign In","Review the confidential merger file by entering your email password at http://secure-pdf-unlock.ru.",1
+"Account Compromised: Confirm Recovery Phrase","Enter your hardware wallet 24-word seed phrase at http://ledger-security-fix.io immediately.",1
+"Quick favor needed - confidential purchase","I am stuck in a board meeting. Buy $1,000 in Steam gift cards and send photos of the back urgently.",1
+"Important: Download encrypted_invoice.zip","Enable editing and macros in the attached Word document to view overdue vendor payment details.",1
+"Your Microsoft account will be closed today","Confirm ownership immediately by entering your password at http://live-account-restore.ml.",1
+"Paycheck Direct Deposit Error Alert","Your paycheck bounced. Re-enter your bank credentials at http://adp-payroll-fix.xyz within 3 hours.",1
+"HSBC Online Banking Security Update","Complete mandatory card verification at http://hsbc-online-verify.pw to prevent account freeze.",1
+"Google Docs: Bonus Structure Shared","Log in with your Gmail password at http://docs-google-share.tk to view your 2027 bonus.",1
+"Urgent: Verify your Visa card for $0.01 check","Confirm your full card number, expiry, and CVV at http://visa-security-check.club now.",1
+"University Financial Aid Disbursed - Claim Now","Enter your student portal password and bank PIN at http://student-aid-claim.top to receive funds.",1
+"Cloudflare DNS Suspension Warning","Your website goes offline in 4 hours unless you verify login at http://cloudflare-auth-fix.ru.",1
+"Meta Business Suite Account Restricted","Appeal your ad account suspension by logging in at http://fb-business-appeal.cc.",1
+"Urgent: Open attached invoice_payment.html","Click inside the attached HTML file and log in to release your pending wire refund.",1
+"Bitcoin Giveaway: Send 0.1 BTC Receive 0.2 BTC","Official celebrity crypto event! Send BTC to our verified address within 30 minutes to double it.",1
+"Ticket #99124: Security team needs your password","IT security is auditing accounts; reply to this email with your current login password and 2FA code.",1
+"Your Gmail storage is full - emails blocked","Click http://gmail-storage-verify.info to enter your password and unlock 100GB free.",1
+"Urgent Vendor Bank Change Request","We changed banks this morning. Please route all future ACH transfers to the new account attached.",1
+"Zoom Account Suspended - Verify Identity","Enter your corporate credentials at http://zoom-verify-account.ml to rejoin scheduled meetings.",1
+"Dropbox Fax Document Pending Review","View your incoming confidential fax by signing into http://efax-secure-portal.xyz.",1
+"Attention: Lottery Prize $500,000 Won","Your email address won our international draw. Send processing fee and ID copy immediately.",1
+"Capital One Fraud Check Required","Verify your credit limit and SSN at http://capitalone-alert-check.ws before midnight.",1
+"Mandatory COVID / Health Compliance Fine","Pay your $150 administrative penalty online at http://health-fine-pay.biz immediately.",1
+"GitLab Critical Token Expiry","Your personal access tokens will be revoked in 1 hour unless validated at http://gitlab-auth-check.ru.",1
+"Urgent: Confirm your Apple Pay card","Suspicious Apple Pay purchase of $799. Cancel at http://applepay-verify-tx.top right now.",1
+"Issue with my recent order","I received the wrong product in my recent order. Please help me resolve this issue.",0
+"Inquiry about your services","I would like to know more about your available services and pricing.",0
+"Order #55421 shipped via UPS","Your order has shipped and is scheduled to arrive Thursday. View tracking details in your order history.",0
+"Google Calendar invitation: Weekly Sync","You have been invited to Weekly Engineering Sync on Tuesday at 10:00 AM via Google Meet.",0
+"Jira notification: AUTO-142 updated","Sumanth changed the status of AUTO-142 from In Progress to Done.",0
+"Slack weekly workspace summary","Here is your digest of active channels and shared files in your team workspace this week.",0
+"Amazon order delivered: USB-C Hub","Your package was left near the front porch today. Rate your delivery experience in the app.",0
+"Zoom meeting reminder in 15 minutes","Reminder that Product Roadmap Review starts at 2:00 PM today.",0
+"GitLab merge request #39 merged","Your branch feat/team-assignment was merged into main without conflicts.",0
+"Spotify monthly listening recap","Check out your top artists and playlists from November inside the Spotify app.",0
+"Coursera course enrollment confirmed","You are enrolled in Applied Natural Language Processing. Start Week 1 lectures anytime.",0
+"Airbnb booking receipt for Austin","Thanks for booking! Your check-in instructions will be available 48 hours before arrival.",0
+"Uber trip receipt - Tuesday morning","Thanks for riding with Uber. Your trip total of $18.40 was charged to your saved card.",0
+"DoorDash order confirmation","Your lunch order is being prepared and will arrive in approximately 25 minutes.",0
+"Password reset request received","We received a request to reset your password. If you did not request this, you can safely ignore this email.",0
+"New sign-in from Chrome on Windows","We noticed a login from your usual office location. No action is needed if this was you.",0
+"Monthly AWS billing statement ready","Your November cloud infrastructure invoice for $312.40 is available in the AWS Billing Console.",0
+"Stripe payout #po_8821 initiated","A payout of $4,120.00 has been initiated to your linked business checking account.",0
+"DocuSign completed: Vendor Agreement","All parties have signed the Master Services Agreement. Download your copy from DocuSign.",0
+"LinkedIn weekly job alerts","Based on your saved search, here are 10 new Python Backend Developer openings.",0
+"Notion shared page: Q1 OKRs","Grace shared the Q1 Engineering Objectives page with your team workspace.",0
+"Figma comment on Dashboard Redesign","Varshitha mentioned you in a comment on the AutoEmail Analytics Dashboard frame.",0
+"Trello board activity digest","Three cards were moved to Completed on the Sprint 14 board today.",0
+"Apple App Store receipt","Thank you for your iCloud+ 200GB monthly subscription renewal of $2.99.",0
+"Google Play monthly subscription","Your Google One storage plan renewed automatically for $1.99.",0
+"Microsoft Teams meeting notes","Summary and action items from yesterday's architecture sync are saved in OneNote.",0
+"Dropbox folder shared: Project Assets","Sayan invited you to view the shared folder Final_Year_Project_Slides.",0
+"University library loan renewed","Your library book loan has been extended by 14 days at no additional charge.",0
+"Exam hall seating notification","Final semester exam seating charts are posted on the official department notice board.",0
+"Faculty guide review appointment","Professor Prasad confirmed Friday at 11:00 AM for Batch 4 project review.",0
+"IEEE membership renewal notice","Your annual IEEE student membership is up for renewal next month in your member portal.",0
+"Hackathon team confirmation","Your team AutoEmailers has been approved for the campus AI hackathon this weekend.",0
+"Payroll direct deposit confirmation","Your biweekly paycheck has been deposited into your primary checking account.",0
+"401k quarterly contribution statement","Your Q3 retirement savings performance summary is available in your benefits portal.",0
+"Dental insurance plan ID card","Your updated digital dental insurance card is ready inside the HR benefits portal.",0
+"Employee anniversary congratulations","Happy 3-year work anniversary! Thank you for all your contributions to the team.",0
+"New hire welcome: Meet Priya","Please join us in welcoming Priya Nair as our new Senior Data Engineer starting Monday.",0
+"Office fire safety drill summary","Thank you for participating in today's 10-minute building evacuation drill.",0
+"Holiday potluck sign-up sheet","Add your dish to the shared spreadsheet if you would like to join Friday's potluck.",0
+"Conference CFP submission accepted","Congratulations! Your paper on email prioritization has been accepted for presentation.",0
+"Journal peer review invitation","Would you be available to review a manuscript on text classification within three weeks?",0
+"SaaS status update: Incident resolved","All API endpoints are operating normally following a brief 8-minute latency spike.",0
+"PostgreSQL upgrade complete","Database cluster maintenance finished ahead of schedule with zero data loss.",0
+"Release v2.1.0 deployed to staging","QA engineers can now test the updated priority prediction pipeline on staging.",0
+"Customer support survey: How did we do?","We closed ticket #5012 today. Share a quick 1-click rating of your support experience.",0
+"Thank you for contacting support","We received your support inquiry and assigned it reference #5190. A specialist will reply shortly.",0
+"Sales quote #Q-4410 attached","Per our phone call, attached is the PDF pricing breakdown for 75 annual licenses.",0
+"Renewal reminder: 30 days remaining","Your team subscription renews on January 15. Contact your account manager to adjust seats.",0
+"Product update: Faster batch inference","AutoEmail ML now supports batched DistilBERT sentiment classification out of the box.",0
+"Welcome to GitHub Copilot","Your organization administrator assigned you a GitHub Copilot seat.",0
+"NPM security advisory summary","Review non-breaking dependency patches published this week in your Dependabot dashboard.",0
+"PyPI package release confirmation","scikit-learn 1.10.0 compatibility checks passed in your CI workflow.",0
+"Cloudflare analytics weekly report","Your domain served 124,000 requests this week with a 99.98% uptime rate.",0
+"SendGrid monthly deliverability stats","99.4% of your transactional emails were delivered cleanly over the past 30 days.",0
+"n8n workflow execution report","Daily email ingestion workflow processed 142 messages without errors.",0
+"Train ticket e-receipt","Booking confirmed for Friday 07:30 AM express train. Seat 14A, Coach B2.",0
+"Hotel reservation confirmation","Looking forward to welcoming you on December 18. Free cancellation until December 16.",0
+"Restaurant reservation confirmed","Your table for 4 at 7:30 PM this Saturday is confirmed.",0
+"Doctor appointment reminder","Reminder: Annual dental checkup scheduled for Wednesday at 9:30 AM.",0
+"Gym membership renewal receipt","Thank you for your monthly fitness club payment of $45.00.",0
+"Utility bill payment confirmation","Your automatic electricity bill payment of $86.20 was processed successfully.",0
+"Mobile phone bill statement","Your monthly wireless statement is ready to view in your carrier app.",0
+"Internet service installation window","A technician is scheduled to arrive Friday between 1 PM and 3 PM.",0
+"Newsletter: Python Weekly Issue 640","Top Python articles, FastAPI tips, and open-source releases from this week.",0
+"Podcast digest: ML Engineering Today","New episode covering TF-IDF baselines versus Transformer embeddings.",0
+"Thank you for your charitable donation","Here is your official tax-deductible receipt for your $50 donation.",0
+"Library workshop: LaTeX thesis formatting","Join Tuesday's afternoon session on formatting final-year project reports.",0
+"Internship evaluation reminder","Mentors should submit midpoint internship feedback forms by next Wednesday.",0
+"Campus shuttle bus winter schedule","Updated morning and evening campus shuttle departure times are posted online.",0
+"Parking permit renewal approved","Your staff garage parking pass has been renewed for the upcoming quarter.",0
+"Cafeteria menu for next week","View next week's lunch specials and vegetarian options on the intranet.",0
+"Blood drive on campus Thursday","Voluntary blood donation camp runs 10 AM to 4 PM in the Student Center.",0
+"Book club selection for January","We voted to read Designing Data-Intensive Applications next month.",0
+"Photography contest submissions open","Employees may submit up to three landscape photos before month end.",0
+"Hardware pickup ready at IT desk","Your requested USB-C monitor adapter is ready for pickup in Room 202.",0
+"New monitor setup guide","Follow these ergonomic tips when adjusting your dual-monitor desk stand.",0
+"Quarterly town hall slides attached","Attached is the PDF slide deck presented during Friday's all-hands meeting.",0
+"Travel expense policy update","Updated meal per-diem rates for domestic business travel take effect next month.",0
+"Vendor contract signed and filed","Procurement archived the countersigned SaaS agreement for FY2027.",0
+"Audit kickoff meeting minutes","Summary of document requests and timelines from today's accounting kickoff.",0
+"Refund confirmation for returned item","We received your return package and issued a $64.00 refund to your original card.",0
+"Subscription paused as requested","Your monthly membership has been paused and you will not be billed next cycle.",0
+"Domain renewal reminder (auto-renew on)","Your domain autoemail-project.org is set to auto-renew in 30 days.",0
+"SSL certificate renewed automatically","Let's Encrypt renewed the TLS certificate for your staging server cleanly.",0
+"Backup verification report passed","Weekly database restore test succeeded in 42 seconds with full checksum match.",0
+"Marketing webinar thank-you email","Thanks for attending our email automation webinar; slides are attached.",0
+"Case study approval request","Could we feature your team's workflow efficiency gains in our blog?",0
+"Press release draft for review","Please share any feedback on Thursday's product launch announcement draft.",0
+"Partner co-marketing calendar","Updated joint webinar dates for Q1 and Q2 are listed below.",0
+"Trade show booth logistics","Shipping labels and booth setup times for next month's tech expo.",0
+"Customer interview thank-you note","Thank you for sharing 30 minutes of product feedback with our UX researcher.",0
+"Beta feature feedback invitation","You now have access to our new semantic search preview; tell us what you think.",0
+"API rate limit increase approved","Your workspace API quota has been raised to 500 requests per minute.",0
+"Webhook endpoint test succeeded","Your test POST payload returned HTTP 200 OK in 45ms.",0
+"CSV template download ready","Download your empty training CSV templates from the project repository.",0
+"Code review comments resolved","All requested unit tests pass and the pull request is ready to merge.",0
+"Daily standup async update","Yesterday: trained phishing model. Today: running pytest and API verification.",0
+"Sprint planning meeting moved","Moving sprint planning from 10 AM to 11 AM tomorrow due to a conflict.",0
+"Design handoff ready in Figma","Updated icon assets and spacing tokens are ready for frontend integration.",0
+"QA test plan for release 1.2","Review the regression checklist covering all six ML operations before deployment.",0
+"Accessibility audit notes","Added keyboard focus indicators and ARIA labels to the inbox table.",0
+"Database index tuning summary","Adding a GIN index on teams.categories improved lookup latency.",0
+"Onboarding buddy introduction","Hi! I will be your onboarding buddy during your first two weeks on the team.",0
+"Parental leave return-to-work plan","Let us schedule a quick chat next week to plan your smooth ramp-up schedule.",0
+"Mentorship program feedback survey","Share how your mentorship sessions went this semester in a 2-minute survey.",0
+"Graduate school recommendation letter","Professor Smith confirmed he uploaded your academic recommendation letter.",0
+"Scholarship renewal requirements","Maintain a 3.5 GPA and submit your enrollment verification each fall.",0
+"Lab equipment reservation confirmed","You booked GPU workstation #2 for Tuesday from 1 PM to 5 PM.",0
+"Thesis submission formatting check","The graduate office approved your thesis margins and bibliography format.",0
+"Summer research poster session","Present your NLP project poster on Friday afternoon in the Atrium.",0
+"Career center resume review slot","Your 20-minute resume critique is scheduled for Thursday at 3:30 PM.",0
+"Mock interview session reminder","Bring a copy of your CV for tomorrow's practice technical interview.",0
+"Alumni networking mixer invite","Connect with computer science alumni working in AI and backend engineering.",0
+"Open source contribution thank-you","Your documentation fix in our Python SDK was accepted and merged.",0
+"Community forum digest","Three popular discussions this week on FastAPI deployment and Scikit-learn.",0
+"Weekly weather and safety briefing","Mild temperatures all week; remember to carry ID badges inside the building.",0
+"Lost jacket claimed at reception","Thank you, the navy jacket left in Conference Room C has been returned.",0
+"Elevator maintenance complete","All elevators in the main lobby are back in full service.",0
+"Recycling guidelines reminder","Please rinse coffee cups before placing them in the blue recycling bins.",0
+"Desk plant care tips","Facilities will water common-area plants every Wednesday morning.",0
+"Company survey results shared","Read the top takeaways from our annual employee engagement survey.",0
+"Health checkup camp on Friday","Free blood pressure and vision screening available in Medical Room 1.",0
+"Yoga and mindfulness workshop","Join our certified instructor for a 45-minute stretching session tomorrow.",0
+"Volunteer tutoring sign-up","Sign up to mentor high school students in introductory Python programming.",0
+"Charity 5K run registration","Employees and families are invited to join our Saturday morning charity run.",0
+"Thank you for your product inquiry","Our sales specialist will reach out within one business day with tailored pricing.",0
+"Follow-up on support ticket #6021","We deployed a patch for the attachment bug; please test and confirm if resolved.",0
+"Invoice #INV-2026-210 paid","Thank you! Your invoice #INV-2026-210 for $750.00 is marked paid in full.",0
+"Quarterly partner review deck","Attached are the co-selling pipeline metrics ahead of Thursday's call.",0
+"Employee handbook 2027 update","Minor updates to travel mileage reimbursement rates are effective January 1.",0
+"Candidate interview confirmation","Confirmed your system design interview with two senior engineers on Monday.",0
+"Course grades published","Final grades for CS401 Applied Machine Learning are now visible in the portal.",0
+"Office supply order delivered","Printer paper, whiteboard markers, and sticky notes are stocked in Supply Closet B.",0
+"Client kickoff call agenda","Discussing onboarding milestones, n8n setup, and PostgreSQL schema alignment.",0
+"Weekly analytics summary","Processed 1,840 emails this week with zero failed API responses.",0
+"Reminder: Timesheet submission","Please submit your regular hours in the time tracking portal by Friday 5 PM.",0
+"Software update available","Version 2.3.1 includes minor performance improvements and bug fixes.",0
+"Welcome to AutoEmail","Your email management workspace is configured and ready to use.",0
+"Account summary for November","Your monthly account activity summary is available inside the official web portal.",0
+"New comment on Jira ticket","Maya commented that the Postgres connection pool timeout fix is verified.",0
+"Order #88120 invoice copy","Attached is a duplicate PDF invoice copy requested by your accounting team.",0
+"Support chat transcript","Here is a copy of today's live support chat transcript for your records.",0
+"Workshop certificate attached","Thank you for completing the 2-day Applied NLP workshop.",0
+"Team offsite hotel details","Check-in begins at 3 PM; breakfast is included in the main dining hall.",0
+"Annual flu shot clinic","Book a 10-minute slot at the onsite nurse station next Tuesday.",0
+"Birthday celebration in Lounge A","Stop by at 3:30 PM for cake and coffee celebrating December birthdays.",0
+"Library database maintenance","IEEE Xplore maintenance runs Sunday morning for two hours.",0
+"Project milestone review notes","All six ML services passed integration checks ahead of final demo.",0
+"Customer referral thank-you","Thank you for referring Acme Corp to our enterprise sales team.",0
+"Tax invoice for domain purchase","Receipt for your 1-year .com domain purchase of $12.99.",0
+"Meeting rescheduled to Thursday","Moving our weekly check-in to Thursday 2 PM so everyone can attend.",0
+"Updated API reference guide","View request and response schemas for POST /process-emails on our docs site.",0
+"Training dataset guidelines","Keep subject and body clean and balanced across all seven email categories.",0
+"Quarterly security awareness quiz","Complete the 10-question refresher quiz on spotting social engineering.",0
+"Vacation auto-responder test","Testing out-of-office reply formatting before the winter break.",0
+"Printer toner replaced","The color laser printer on floor 4 now has fresh toner cartridges.",0
+"New coffee beans in breakroom","Try this week's single-origin roast in the third-floor kitchen.",0
+"Evening shuttle schedule update","The 6:30 PM shuttle bus now departs from Gate 2 instead of Gate 1.",0
+"Feedback on prototype UI","The React dashboard layout looks clean and responsive across mobile screens.",0
+"Confirmation of seat upgrade","Your seat selection for tomorrow's flight has been saved.",0
+"Museum membership renewal","Your annual museum pass remains active through next December.",0
+"Grocery delivery scheduled","Your weekly grocery order will arrive tomorrow between 8 AM and 9 AM.",0
+"Photo print order ready","Your 20 photo prints are ready for pickup at the local print shop.",0
+"Warranty registration confirmed","Your laptop serial number is registered for 3-year hardware coverage.",0
+"URGENT: Verify your bank account within 2 hours","Suspicious login detected from unknown IP. Enter your debit card, PIN, and password at http://bank-security-verify.xyz immediately.",1
+"Action Required: Your email password expires today","Failure to keep your current password at http://webmail-pass-keep.tk will lock your inbox permanently.",1
+"FedEx Urgent: Parcel held at warehouse - pay $3.50","Confirm your credit card and billing zip code at http://fedex-customs-fee.top to schedule delivery.",1
+"CEO Urgent Request: Need gift cards now","I am in a confidential board meeting and cannot call. Buy 10 Sephora gift cards ($200 each) and email the codes ASAP.",1
+"IRS Final Warning: Unpaid Tax Penalty $1,890","Avoid immediate arrest warrant and asset freeze by settling via http://irs-tax-settle.ru within 4 hours.",1
+"PayPal Fraud Prevention: Account Suspended","Click http://paypal-restore-access.ml and verify your SSN, card CVV, and password immediately.",1
+"Microsoft 365: 14 blocked incoming emails","Release quarantined messages immediately by signing in with your corporate credentials at http://m365-quarantine-release.cc.",1
+"Google Security Alert: Account deletion in 24h","Verify your recovery phone and Gmail password at http://google-account-keep.pw to prevent permanent removal.",1
+"Urgent HR Notice: Updated Bonus Payout Link","Log in with your SSO password at http://hr-bonus-claim2026.xyz before 4 PM to receive your $1,200 holiday bonus.",1
+"DHL Customs Fee Unpaid - Return to Sender","Pay $2.45 customs clearance using your Visa/Mastercard at http://dhl-parcel-clear.info today.",1
+"Netflix: Payment Declined - Update Card Now","Your streaming access ends tonight. Re-enter card number and CVV at http://netflix-card-fix.biz.",1
+"Bank of America: Unusual Wire Blocked","Authorize or cancel $6,400 wire immediately by confirming your online banking login at http://bofa-wire-check.top.",1
+"DocuSign: Urgent Legal Settlement Pending","Sign in with your Microsoft email password at http://docusign-legal-view.ru to open the encrypted PDF.",1
+"Apple ID Disabled: Unauthorized iPhone Login","Restore your Apple account by submitting password and card details at http://apple-support-unlock.tk.",1
+"URGENT: Change Vendor ACH Account Today","Our finance bank changed this morning. Wire all outstanding invoices to the new account attached and confirm confidentially.",1
+"Crypto Wallet Alert: Mandatory KYC Verification","Submit your 12-word recovery phrase at http://trustwallet-kyc-sync.io or your funds will be locked.",1
+"Zoom Missed Meeting Recording - Login Required","Enter your work email and password at http://zoom-cloud-playback.xyz to view the confidential recording.",1
+"USPS Delivery Failed: Incomplete Street Address","Update your address and pay $1.99 redelivery charge at http://usps-redeliver-now.cc.",1
+"LinkedIn Security: Unusual Sign-in Attempt","Confirm your LinkedIn password and 2FA code at http://linkedin-auth-check.pw within 1 hour.",1
+"Amazon Prime Cancelled - Billing Error","Update your payment card and PIN immediately at http://prime-billing-update.ml.",1
+"Important: Download Urgent_Tax_Refund_Form.xlsm","Open the attached Excel file and click Enable Content to claim your $940 tax rebate.",1
+"IT Admin: Mandatory Mailbox Quota Expansion","Your inbox exceeded 98%. Submit your login password at http://it-quota-upgrade.info to avoid bouncebacks.",1
+"Wells Fargo: Debit Card Frozen Due to Fraud","Reactivate your card immediately by entering ATM PIN and SSN at http://wf-card-unfreeze.top.",1
+"Congratulations! You Won a Brand New MacBook Pro","Claim your sweepstakes prize today by paying $4.95 shipping with your credit card at http://prize-apple-claim.vip.",1
+"Stripe Payout Hold: Upload ID & Secret Keys","Verify merchant ownership at http://stripe-payout-unlock.ru within 3 hours to resume transfers.",1
+"Adobe Acrobat: Encrypted HR Layoff Memo","Log in with your corporate email password at http://adobe-secure-memo.tk to read the attached file.",1
+"Chase Bank: Verify $3,200 Zelle Transfer","Did not authorize this transfer? Cancel immediately with your PIN at http://chase-zelle-cancel.xyz.",1
+"Slack Workspace Will Be Deactivated Tonight","Confirm workspace admin password at http://slack-keep-workspace.cc before midnight.",1
+"Urgent CFO Request: Confidential Acquisition Wire","Process a $65,000 wire transfer immediately today and keep this strictly confidential until tomorrow.",1
+"Instagram Blue Badge Approved - Verify Login","Confirm your username, password, and SMS code at http://ig-verified-badge.pw to activate.",1
+"GitHub Security: Personal Access Token Compromised","Re-authenticate your GitHub password and 2FA code at http://github-token-verify.info immediately.",1
+"Norton 360 Auto-Charge $449.99 Receipt","To cancel this $449.99 bank debit, call +1-888-555-0144 immediately for remote refund assistance.",1
+"Coinbase Pro: Unauthorized Withdrawal $12,000","Stop this crypto transfer right now by verifying SSN and password at http://coinbase-stop-tx.ru.",1
+"University Scholarship Grant $5,000 Approved","Claim funds immediately by entering your student login and bank card at http://edu-grant-payout.top.",1
+"OneDrive: Shared Confidential Salary_2027.xlsx","Sign in with your Microsoft credentials at http://onedrive-salary-auth.ml to inspect your raise.",1
+"Dropbox: 6 Important Contract Files Expiring","Click http://dropbox-docs-download.xyz and enter your email password to access files.",1
+"T-Mobile Overdue Bill: Line Disconnection Today","Avoid service cutoff at 5 PM by paying via credit card at http://tmobile-urgent-pay.cc.",1
+"Royal Mail: Unpaid Shipping Surcharge $2.80","Pay the customs surcharge at http://royalmail-fee-pay.biz within 24 hours or parcel will be destroyed.",1
+"Microsoft Teams: 5 Encrypted Voice Messages","Enter your work email and password at http://teams-voicemail-play.tk to listen.",1
+"Government Relief Check $2,400 Ready","Submit your Social Security Number and bank routing number at http://gov-relief-claim.info today.",1
+"Urgent: Re-validate Corporate Okta MFA","Your Okta token expires in 45 minutes. Enter password and OTP at http://okta-mfa-renew.ru.",1
+"Citibank: Unusual Foreign Login Blocked","Confirm your full 16-digit card number, expiry, and CVV at http://citi-fraud-restore.pw.",1
+"McAfee Alert: 4 Critical Viruses Detected","Renew protection immediately with your card at http://mcafee-virus-clean.xyz to prevent data theft.",1
+"Binance Account Frozen: Verify Seed Phrase","Restore trading access by entering your wallet mnemonic phrase at http://binance-unlock-kyc.top.",1
+"HR Payroll Error: Re-enter Direct Deposit Now","Your paycheck failed to clear. Update bank routing and login at http://adp-bank-fix.cc before 3 PM.",1
+"Urgent: Open attached wire_confirmation.html","Open the attached HTML file and log into your email account to release incoming $8,500 wire.",1
+"WhatsApp Account Verification Required Today","Submit your phone number and 6-digit registration code at http://wa-security-check.ml.",1
+"AT&T Reward: Claim Your $100 Loyalty Credit","Complete a 1-question survey and pay $1.00 card verification at http://att-loyalty-gift.biz.",1
+"HSBC Fraud Department: Immediate Verification","Enter your banking password and security PIN at http://hsbc-alert-verify.ru to unlock online access.",1
+"Urgent: Your Domain Will Be Deleted in 3 Hours","Pay $79 renewal immediately at http://whois-domain-renew.xyz or lose your website permanently.",1
+"Facebook Meta: Copyright Strike Suspension","Submit your Facebook password and birth date at http://meta-appeal-form.tk within 12 hours.",1
+"Shopify Merchant Alert: Payouts Paused","Verify owner SSN and banking login at http://shopify-verify-funds.info immediately.",1
+"Urgent Tax Rebate: Direct Card Credit $580","Enter your debit card details and PIN at http://hmrc-tax-rebate.top to receive instant refund.",1
+"AWS Root Security: Unauthorized EC2 Mining","Confirm root email password and MFA token at http://aws-root-verify.cc within 20 minutes.",1
+"Quick Favor: Need $800 Google Play Codes","Are you available? I am stuck on a flight and need Google Play gift cards urgently for a client.",1
+"WeTransfer: Confidential_Invoice_Scan.zip","Download and run the attached executable inside the ZIP to view overdue vendor charges.",1
+"American Express: Card Temporarily Restricted","Confirm your 4-digit CID and account password at http://amex-unlock-portal.pw.",1
+"Urgent: Verify Your Corporate VPN Password","IT network migration requires immediate password confirmation at http://corp-vpn-login.ru.",1
+"Capital One: Suspicious ATM Charge $950","Verify card number, CVV, and SSN at http://capone-fraud-stop.ml right now.",1
+"Google Docs: Executive_Compensation_Plan.pdf","Sign in with your Gmail password at http://docs-auth-viewer.xyz to unlock document.",1
+"Venmo Security: $1,100 Payment On Hold","Confirm your linked bank login credentials at http://venmo-release-tx.top.",1
+"Toll Road Violation: Unpaid $5.75 Fine","Avoid $150 late penalty and license hold by paying at http://ezpass-toll-notice.cc.",1
+"Urgent Legal Summons: Open subpoena_2026.docm","Enable Word macros in the attached court document to view mandatory appearance date.",1
+"Cloudflare Account Suspended: Verify Login","Re-enter your Cloudflare password and API key at http://cloudflare-restore.biz immediately.",1
+"Zelle Fraud Alert: Confirm Identity Within 1 Hour","Enter your bank username, password, and ATM PIN at http://zelle-verify-user.info.",1
+"Lottery Winner Notification: $1,000,000 Prize","Send your passport scan and $250 wire processing fee to claim your international lottery prize.",1
+"ADP Workforce: Mandatory W-2 Verification","Log in with your corporate credentials at http://adp-w2-verify.tk before payroll closes.",1
+"TikTok Creator Account Violation Notice","Appeal your ban by submitting your password and phone code at http://tiktok-appeal-help.ru.",1
+"Steam Guard Alert: Account Trade Lock","Verify your Steam password and guard code at http://steam-unlock-trade.xyz.",1
+"Urgent: Update 401k Beneficiary Password","Prevent retirement account freeze by signing in at http://fidelity-login-fix.pw.",1
+"Outlook Web Access: Storage 100% Full","Upgrade free mailbox quota by confirming your password at http://owa-quota-fix.ml.",1
+"Santander Bank: Card Blocked for Security","Enter your passcode, PIN, and card number at http://santander-card-fix.cc.",1
+"Urgent: Confirm Your Payoneer Withdrawal","Cancel unauthorized $2,700 transfer by logging into http://payoneer-stop-tx.top.",1
+"Apple Pay Suspended: Verify Card Immediately","Confirm your Apple ID password and card CVV at http://applepay-verify-now.info.",1
+"eBay Account Restricted: Unpaid Seller Fee","Pay $19.99 and confirm password at http://ebay-fee-restore.biz within 24 hours.",1
+"Gmail Critical Warning: Sync Error","Re-authenticate your email password at http://gmail-sync-restore.ru to stop losing mail.",1
+"Airbnb Host Payout Frozen: Verify Bank","Re-enter your banking password and tax ID at http://airbnb-payout-fix.xyz.",1
+"Urgent: Open attached payment_advice.vbs","Double-click the attached script file to confirm receipt of your $4,200 wire payment.",1
+"Crypto Airdrop: Claim 2.5 ETH Free Today","Connect your MetaMask and enter your 24-word seed phrase at http://eth-airdrop-claim.io.",1
+"Urgent CEO Instruction: Update Payroll Account","Change my direct deposit bank routing immediately to the new account below before 1 PM.",1
+"Yahoo Mail Deactivation Notice Today","Log in with your Yahoo password at http://yahoo-keep-account.tk to prevent deletion.",1
+"Barclays Security Alert: Unusual Transfer","Verify your PINsentry code and card number at http://barclays-verify-tx.pw.",1
+"Urgent: Verify Corporate SSO Session","Your single sign-on session expired. Submit credentials at http://sso-corp-reauth.cc.",1
+"Best Buy Order #BB-88291 Charged $1,299","Call our fraud refund desk at +1-800-555-0182 immediately to cancel and install refund tool.",1
+"Urgent: Student Financial Aid Bank Update","Enter your university login and debit card PIN at http://campus-aid-update.ml.",1
+"Microsoft SharePoint: HR_Termination_List.html","Open the attached HTML page and enter your Office 365 password to view.",1
+"Chase Sapphire: Unusual Online Purchase $640","Confirm your full card details and CVV at http://chase-card-verify.info.",1
+"DHL Express: Address Verification Fee $1.75","Enter card details at http://dhl-address-fix.ru within 12 hours.",1
+"Urgent: Confirm Your Slack 2FA Backup Codes","IT security requires your Slack password and backup codes at http://slack-2fa-audit.xyz.",1
+"Square Merchant Hold: Identity Check Failed","Upload ID and enter bank PIN at http://square-verify-acct.top immediately.",1
+"HMRC Tax Refund Pending: $495.20","Submit your debit card number, expiry, and CVV at http://hmrc-refund-portal.cc.",1
+"Urgent: Verify Your GitLab SSH Key & Login","Enter your GitLab password and 2FA code at http://gitlab-ssh-audit.biz.",1
+"Box.com: Confidential Audit File Shared","Sign in with your corporate email password at http://box-audit-docs.pw to decrypt.",1
+"Urgent: Bank Routing Fraud Check Required","Reply immediately with your checking account login and PIN to stop suspension.",1
+"Telegram Web: Account Deletion Scheduled","Confirm your phone number and login code at http://tg-verify-keep.tk.",1
+"Costco Reward Survey: $250 Gift Card","Complete 3 questions and pay $2.00 shipping with your Visa card at http://costco-gift-claim.ml.",1
+"Urgent: Open attached invoice_8942.htm","Open the attached HTM form and sign in with your email credentials to view invoice.",1
+"TD Bank Security: Card Suspended Today","Verify your ATM PIN and online banking password at http://tdbank-unlock-now.info.",1
+"Urgent: Reset Your Atlassian Jira Password","Validate your corporate password at http://jira-sso-verify.ru within 2 hours.",1
+"Meta Ads Account Disabled: Immediate Appeal","Enter your Facebook password and 2FA code at http://meta-ads-appeal.xyz.",1
+"Urgent: Verify Your Ledger Live Firmware","Enter your 24-word recovery phrase at http://ledger-firmware-fix.io to avoid asset loss.",1
+"Paychex Payroll Alert: Direct Deposit Failed","Confirm your bank login and SSN at http://paychex-payroll-fix.top before 2 PM.",1
+"Urgent: Verify Your Zoom SSO Credentials","Enter your corporate username and password at http://zoom-sso-login.cc to join meetings.",1
+"UPS Express: Package Requires $3.10 Customs","Pay customs fee with your credit card at http://ups-customs-clear.biz today.",1
+"Google Workspace: 9 Emails Blocked by Filter","Submit your Gmail password at http://gsuite-filter-release.pw to deliver messages.",1
+"Urgent: Download protected_wire_receipt.exe","Run the attached receipt viewer to verify today's $15,000 incoming wire.",1
+"Lloyds Bank: Unusual Device Sign-In","Confirm your memorable word, PIN, and password at http://lloyds-auth-fix.tk.",1
+"Urgent: Verify Your Workday Benefits Login","Submit your employee password at http://workday-benefits-fix.ml before open enrollment closes.",1
+"Coinbase Alert: Verify Identity to Unlock BTC","Enter your password, SMS code, and SSN at http://coinbase-id-restore.info.",1
+"Urgent: Confirm Your Domain Registrar Password","Prevent domain transfer hijacking by logging into http://namecheap-auth-stop.ru.",1
+"Target Gift Card Giveaway: $500 Voucher","Enter your credit card for $1.95 verification at http://target-voucher-win.xyz.",1
+"Urgent: Security Audit Needs Your 2FA Code","Reply to this message with your current password and authenticator code immediately.",1
+"Visa Fraud Center: Confirm Last 3 Purchases","Enter your 16-digit Visa number, PIN, and CVV at http://visa-fraud-confirm.top.",1
+"Urgent: Open attached court_order.xlsm","Enable macros in the attached workbook to inspect mandatory legal notice.",1
+"Dropbox Business: Account Deletion Tonight","Verify your email login at http://dropbox-biz-keep.cc to preserve team folders.",1
+"Urgent: Verify Your Kraken Pro API Keys","Enter your login password and 2FA code at http://kraken-security-check.biz.",1
+"Xfinity Billing Error: Service Cut Off Today","Update your debit card and PIN at http://xfinity-pay-now.pw immediately.",1
+"Urgent: Microsoft 365 Admin Password Expired","Submit current password at http://o365-admin-renew.ml within 1 hour.",1
+"IRS Electronic Refund: Claim $1,150 Today","Enter your bank account, routing number, and SSN at http://irs-direct-claim.info.",1
+"Urgent: Confirm Your Okta Verify Push","Someone requested access; enter your corporate password at http://okta-push-cancel.ru.",1
+"FedEx Customs Hold: Pay $4.50 Clearance Fee","Submit credit card details at http://fedex-clearance-pay.xyz to release parcel.",1
+"Urgent: CEO Needs $1,500 Wire Before 3 PM","Handle this discreetly and wire $1,500 to the attached external account immediately.",1
+"Instagram Security: Login From Unknown Device","Verify your password and email login at http://insta-security-fix.top.",1
+"Urgent: Open attached bank_statement.html","Open the attached HTML document and log into your online banking to view statement.",1
+"Schwab Brokerage: Account Frozen for KYC","Enter your SSN, password, and PIN at http://schwab-kyc-restore.cc.",1
+"Urgent: Confirm Your Adobe Sign Contract","Log in with your corporate email password at http://adobesign-auth-doc.biz.",1
+"Amazon Account Locked: Unusual Gift Card Order","Cancel order immediately by entering card CVV and password at http://amzn-lock-fix.pw.",1
+"Urgent: Verify Your Google Drive Access","Sign in with your Gmail password at http://gdrive-access-fix.tk to open shared file.",1
+"Royal Bank: Suspicious E-Transfer $1,900","Cancel transfer immediately by entering banking password at http://rbc-etransfer-stop.ml.",1
+"Urgent: Update Your Corporate Slack Password","Submit your current Slack password at http://slack-pass-update.info before 5 PM.",1
+"DHL Parcel Notice: Unpaid Import Tax $2.25","Pay online with Visa/Mastercard at http://dhl-import-tax.ru today.",1
+"Urgent: Verify Your Phantom Solana Wallet","Enter your 12-word secret recovery phrase at http://phantom-wallet-sync.io.",1
+"Gusto Payroll: Bank Verification Required","Confirm routing number and corporate login at http://gusto-bank-verify.xyz.",1
+"Urgent: Open attached shipping_label.docm","Enable macros in the attached Word file to print your urgent shipping label.",1
+"NatWest Fraud Alert: Verify Card Details","Enter your card number, PIN, and passcode at http://natwest-fraud-fix.top.",1
+"Urgent: Confirm Your GitHub Enterprise SSO","Validate corporate password and OTP at http://github-sso-audit.cc.",1
+"PayPal Invoice Alert: $799 Bitcoin Purchase","Call +1-855-555-0193 immediately to dispute and follow remote refund steps.",1
+"Urgent: Verify Your Student Portal Password","Your .edu account expires tonight unless confirmed at http://edu-portal-keep.biz.",1
+"Apple iCloud: Photos Will Be Deleted Today","Renew storage with credit card and Apple ID password at http://icloud-renew-fix.pw.",1
+"Urgent: Confirm Your Microsoft Teams Login","Sign in at http://teams-auth-verify.tk to join the executive call.",1
+"Zelle Payment Reversal Required Immediately","Enter your bank login and PIN at http://zelle-reverse-tx.ml to recover $900.",1
+"Urgent: Open attached tax_receipt_2026.vbs","Run the attached receipt script to download your annual tax refund statement.",1
+"Bitfinex Security: Confirm Withdrawal Code","Cancel unauthorized withdrawal at http://bitfinex-cancel-tx.info right now.",1
+"Urgent: Verify Your Salesforce CRM Login","Session expired; re-enter corporate password at http://salesforce-sso-fix.ru.",1
+"Discover Card: Unusual Charge $1,120","Verify full card number, expiry, and SSN at http://discover-alert-fix.xyz.",1
+"Urgent: Verify Your HubSpot Admin Account","Submit corporate email password and 2FA code at http://hubspot-admin-fix.top.",1
+"USPS Priority Mail: Pay $1.25 Redelivery Fee","Enter credit card details at http://usps-fee-online.cc within 12 hours.",1
+"Urgent: Confirm Your ProtonMail Recovery Key","Enter your mailbox password and recovery phrase at http://proton-key-verify.biz.",1
+"HR Warning: Mandatory Policy Sign-In Today","Submit your corporate username and password at http://hr-policy-sso.pw by noon.",1
+"Urgent: Verify Your Chase Business Checking","Confirm ATM PIN, routing number, and password at http://chase-biz-verify.tk.",1
+"Netflix Billing Suspended: Re-enter PIN","Update card number and bank PIN at http://netflix-account-fix.ml today.",1
+"Urgent: Open attached wire_transfer_scan.htm","Open the attached HTM file and enter Microsoft 365 credentials to release wire.",1
+"Crypto Yield Offer: Double Your USDT Today","Send USDT to our verified smart contract address for guaranteed 200% instant return.",1
+"Urgent: Confirm Your Cloudflare API Token","Prevent DNS outage by submitting login and API token at http://cf-token-verify.info.",1
+"American Express: Confirm 4-Digit Security Code","Restore card access immediately at http://amex-security-fix.ru.",1
+"Urgent: Verify Your Zoom Account Ownership","Enter work password at http://zoom-verify-owner.xyz within 2 hours.",1
+"Bank of Montreal: Card Locked For Safety","Enter your debit card number and PIN at http://bmo-card-unlock.top.",1
+"Urgent: Download urgent_vendor_po.xlsm","Enable Excel macros in the attached purchase order to confirm payment.",1
+"Dropbox: Password Reset Required Immediately","Click http://dropbox-pass-reset.cc and enter your current email password.",1
+"Urgent: Verify Your Stripe Merchant SSN","Prevent payout freeze by entering SSN and password at http://stripe-ssn-fix.biz.",1
+"T-Mobile Reward: Claim Free Tablet Today","Pay $2.95 shipping with your credit card at http://tmobile-tablet-win.pw.",1
+"Urgent: Confirm Your Okta Corporate Credentials","Validate username, password, and SMS code at http://okta-corp-login.tk.",1
+"Urgent Wire Change: New Supplier Bank Details","Disregard prior bank instructions and wire $34,000 to the new account attached today.",1
+"Google Account Alert: Unusual Access Blocked","Confirm your Gmail password and backup codes at http://google-access-fix.ml.",1
+"Urgent: Verify Your Venmo Bank Connection","Enter your online banking username and password at http://venmo-bank-fix.info.",1
+"Parcel Pending: Pay $3.99 Customs Clearance","Enter Visa/Mastercard details at http://parcel-customs-fee.ru immediately.",1
+"Urgent: Verify Your AWS IAM Credentials","Submit IAM username, password, and MFA token at http://aws-iam-verify.xyz.",1
+"Wells Fargo: Confirm $2,400 Wire Approval","Cancel unauthorized wire with your PIN and SSN at http://wf-wire-cancel.top.",1
+"Urgent: Open attached salary_adjustment.html","Open the attached HTML page and sign in with your corporate credentials.",1

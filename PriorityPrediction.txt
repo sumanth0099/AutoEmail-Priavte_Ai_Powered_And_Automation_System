@@ -1,0 +1,8 @@
+Priority Prediction---->Random Forest
+Random Forest is a supervised machine learning algorithm that uses multiple decision trees and combines their predictions to make a final prediction.
+
+In AutoEmail, it will predict the priority of an email:
+- CRITICAL
+- HIGH
+- MEDIUM
+- LOW

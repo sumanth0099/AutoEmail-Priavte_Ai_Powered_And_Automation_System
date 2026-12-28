@@ -1,0 +1,24 @@
+User enters prompt
+first we would check whether this can be done using available functions
+if not we would classify it as two types can be done by splitting action cant be done by splitting
+
+
+now groq returns a json
+{
+ possible:true or false,
+ possible_through_splitting:true or false,
+}
+
+
+if possible is true that means no need to split action can be done
+is possible is false and possible_through_splitting is true
+then it can be achieved through individual actions
+
+if both have false then currently available tools not support required action manual operation is required
+
+
+
+
+Function selection
+
+Function_Name | Function_Detailed_Description  | Function_Embeddings

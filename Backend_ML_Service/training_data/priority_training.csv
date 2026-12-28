@@ -1,0 +1,241 @@
+subject,body,priority
+"URGENT: Production database server down","Our primary PostgreSQL cluster is unreachable and all customer logins are failing right now.",CRITICAL
+"CRITICAL SECURITY ALERT: Unauthorized login detected","Multiple unauthorized root SSH attempts succeeded on production node 3. Immediate containment required.",CRITICAL
+"Payment gateway completely down","Customers cannot complete checkout; Stripe webhook processing is returning 500 errors across all regions.",CRITICAL
+"Data breach containment required immediately","An exposed S3 bucket with customer PII was reported. Escalate to security incident response now.",CRITICAL
+"SLA breach imminent in 30 minutes","Enterprise client Apex Corp's production API has been down for 90 minutes. Immediate engineer needed.",CRITICAL
+"Payroll disbursement failed today","The automated salary batch failed due to bank gateway timeout and employees are unpaid today.",CRITICAL
+"Production Kubernetes cluster crashloop","All backend ML pods are in CrashLoopBackOff after the latest deployment. Rollback immediately.",CRITICAL
+"Ransomware alert on finance workstation","Endpoint protection flagged suspicious encryption activity on an accounting laptop. Isolate machine now.",CRITICAL
+"Site-wide outage affecting all users","The main web application is returning 503 Service Unavailable for 100 percent of incoming traffic.",CRITICAL
+"Critical zero-day vulnerability patch now","Emergency CVE-2026-9012 allows remote code execution. Apply hotfix to all edge servers immediately.",CRITICAL
+"Customer production data corruption bug","A migration script is overwriting active customer records in production. Stop the job immediately.",CRITICAL
+"DNS resolution failing for primary domain","Our main domain is failing DNS lookups globally. Contact registrar and Cloudflare immediately.",CRITICAL
+"Emergency escalation from CEO","Our largest enterprise client is threatening contract termination today due to unresolved downtime.",CRITICAL
+"Email ingestion pipeline halted","Zero incoming emails are being processed by n8n since 08:00 UTC due to queue deadlock.",CRITICAL
+"SSL certificate expired on production API","All HTTPS calls to api.company.com are failing TLS verification right now.",CRITICAL
+"Memory leak causing OOM crashes every 5 minutes","The FastAPI inference service keeps restarting with out-of-memory kills under load.",CRITICAL
+"Wire transfer fraud attempt detected","Accounts payable received a spoofed executive request for $95,000. Freeze outgoing wires immediately.",CRITICAL
+"Active DDoS attack degrading service","Edge servers are seeing 400k requests per second; enable rate limiting and WAF rules now.",CRITICAL
+"Production backup job failed 3 nights in a row","Automated database snapshots failed again with disk full error. Urgent storage remediation required.",CRITICAL
+"Critical compliance audit failure today","Regulators flagged missing access logs for the past 48 hours; provide remediation before 5 PM today.",CRITICAL
+"Authentication service locked out all admins","SSO misconfiguration locked all administrators out of the production console.",CRITICAL
+"Disk usage at 99 percent on primary DB","Write operations will halt within 15 minutes unless WAL logs and temp tables are cleared.",CRITICAL
+"Legal subpoena deadline today","Legal counsel needs preserved email logs exported before 4 PM today for court filing.",CRITICAL
+"Core router hardware failure in datacenter","Primary datacenter uplink dropped; failover link is saturated and packet loss is 40 percent.",CRITICAL
+"Emergency rollback needed for v2.4","Release v2.4 broke password resets for every user. Revert immediately.",CRITICAL
+"Severe phishing campaign targeting staff","Over 30 employees received credential-harvesting links mimicking our HR portal this morning.",CRITICAL
+"Critical bug exposing private tenant emails","A caching bug is returning another organization's emails in search results. Disable endpoint now.",CRITICAL
+"Fire alarm and server room overheating","Datacenter temperature sensor crossed 42C after HVAC chiller failure.",CRITICAL
+"Immediate response needed: regulatory breach notice","Data protection authority requires initial incident report within 2 hours.",CRITICAL
+"Production webhook queue backed up 50,000 events","Event backlog is growing rapidly and customers are missing critical real-time alerts.",CRITICAL
+"Urgent: Final reminder for overdue invoice","Invoice 8841 for $14,000 is 15 days overdue; service suspension scheduled tomorrow unless paid today.",HIGH
+"Interview panel needs rescheduling today","Candidate interview is in 3 hours and our lead engineer fell sick. Please assign a backup interviewer.",HIGH
+"Client waiting on pricing quote by EOD","Acme Ltd needs our signed enterprise proposal before 5 PM today to sign before quarter close.",HIGH
+"Bug blocking sales team CRM sync","Sales reps cannot log new leads since this morning's API change. Needs fix today.",HIGH
+"Contract signature required before deadline","Legal approved the MSA; please countersign by end of business today so onboarding can start tomorrow.",HIGH
+"High-priority support ticket escalated","VIP customer reports duplicate invoices generated for 12 accounts. Investigate today.",HIGH
+"Missing offer letter for Monday start date","New hire starts Monday morning and still needs the finalized onboarding packet today.",HIGH
+"Important: Server maintenance tonight","Database upgrade requires application restart at 11 PM tonight. Confirm readiness before 6 PM.",HIGH
+"Tax filing documents due tomorrow","Accounting needs signed GST verification sheets by tomorrow at noon.",HIGH
+"Broken password reset for enterprise account","A major client's admin cannot reset their password ahead of tomorrow's launch.",HIGH
+"Urgent candidate reference check","We want to release the Senior ML Engineer offer today; please complete the reference call by 4 PM.",HIGH
+"API latency spiked above 4 seconds","Inference response times jumped from 180ms to 4.5s after traffic doubled.",HIGH
+"Action required: renew domain before Friday","Our secondary API domain expires in 48 hours; renew immediately to prevent interruption.",HIGH
+"Customer threatening churn over slow tickets","Enterprise account manager flagged three unresolved support tickets older than 4 days.",HIGH
+"Security patch due within 24 hours","IT security requires all developer laptops to install the OS security update by tomorrow.",HIGH
+"Approval needed for Q4 marketing spend","Campaign launches tomorrow morning and requires finance sign-off today.",HIGH
+"Failed billing retry for key customer","Annual renewal charge of $24,000 was declined; reach out to their billing contact today.",HIGH
+"Urgent: Lab exam review tomorrow morning","Final Year Project review presentation slides must be submitted to the guide by 8 PM tonight.",HIGH
+"Broken SSO login for new tenant","New customer organization with 200 users cannot authenticate via Okta during today's go-live.",HIGH
+"Vendor shipment delayed for event","Hardware demo kits for Thursday's trade show are held at customs; coordinate courier today.",HIGH
+"Priority bug: PDF invoice attachment missing","Customers receiving billing emails report empty PDF attachments since yesterday.",HIGH
+"HR compliance training overdue tomorrow","Ten team members have not completed mandatory compliance training due tomorrow.",HIGH
+"Urgent review of PR #142 before release","Deployment freeze starts at 5 PM today; please review and merge the hotfix PR.",HIGH
+"Missing payroll hours for 4 contractors","Submit approved contractor timesheets by 3 PM today so Friday payroll runs on time.",HIGH
+"Client demo environment broken","Sales has a live prospect demo tomorrow at 9 AM and the staging environment is returning 500s.",HIGH
+"Urgent: Respond to RFP clarification questions","Procurement buyer requested answers to five technical questions by tomorrow afternoon.",HIGH
+"High memory alert on ML worker","Worker RAM usage reached 88 percent; monitor and optimize batch size today.",HIGH
+"Account locked after suspicious attempts","Please verify identity and unlock the finance director's portal access today.",HIGH
+"Important schedule change for board meeting","Tomorrow's executive review moved up to 9:30 AM; update deck tonight.",HIGH
+"Urgent refund approval for double charge","Customer was charged twice for $1,500; approve refund today to avoid chargeback.",HIGH
+"Weekly engineering status report","Here is the summary of completed sprint tasks and upcoming milestones for next week.",MEDIUM
+"Expense reimbursement submitted for review","Please review my $180 travel receipt from last week's client visit when convenient.",MEDIUM
+"Agenda for next Tuesday's sync","Attached is the proposed agenda for next Tuesday's cross-team planning meeting.",MEDIUM
+"Request for academic transcript copy","I would like to request an official transcript for graduate school applications due next month.",MEDIUM
+"Routine software license renewal next month","Our Figma team subscription renews in 3 weeks; let us confirm seat counts next week.",MEDIUM
+"Feedback needed on draft blog post","Could marketing review the attached technical article draft before Friday?",MEDIUM
+"Candidate portfolio for upcoming opening","Sharing a candidate profile for the frontend opening we plan to interview next week.",MEDIUM
+"Question about API pagination limits","Could support clarify the maximum page size supported by the search endpoint?",MEDIUM
+"Update emergency contact details in HRIS","Please verify your emergency contact information by the end of this month.",MEDIUM
+"Annual leave request for next month","I would like to take three days of PTO from the 18th to the 20th next month.",MEDIUM
+"Quarterly budget forecast template","Please fill in your department estimates in the attached sheet by next Wednesday.",MEDIUM
+"Docker image optimization follow-up","Let us reduce the FastAPI container image size during next sprint's tech debt day.",MEDIUM
+"Invitation to product roadmap review","Join us Thursday next week to discuss Q1 priorities and feature requests.",MEDIUM
+"Library book due in 5 days","Reminder that your borrowed engineering reference book is due back next Monday.",MEDIUM
+"Vendor W-9 update request","Please upload your updated tax form to the vendor portal within two weeks.",MEDIUM
+"Follow-up on demo from Tuesday","Thank you for the walkthrough; we are reviewing internally and will follow up next week.",MEDIUM
+"Request for employment verification letter","Could HR provide an employment confirmation letter sometime this week?",MEDIUM
+"UI contrast bug on settings page","Some secondary labels in dark mode are slightly dim on the preferences screen.",MEDIUM
+"Course syllabus updated for Week 8","Updated reading assignments for Week 8 have been posted to the university portal.",MEDIUM
+"Planning office holiday schedule","Please confirm coverage preferences for the December holiday week by next Friday.",MEDIUM
+"Monthly cloud cost breakdown","Attached is October's AWS and PostgreSQL usage summary for routine review.",MEDIUM
+"Request to add new team category","Can an admin add EDUCATION to our team's handled categories next week?",MEDIUM
+"Code review request for feature branch","Whenever you have time this week, please review the refactored embedding helper.",MEDIUM
+"Onboarding checklist reminder","Please finish your remaining onboarding modules within your first two weeks.",MEDIUM
+"Schedule technical interview next week","Please share your availability for a 45-minute technical interview next Tuesday or Wednesday.",MEDIUM
+"Inquiry about volume discount options","We are evaluating an upgrade next quarter and would appreciate a standard rate card.",MEDIUM
+"Quarterly performance review kickoff","Self-reviews open next Monday and are due in three weeks.",MEDIUM
+"New documentation page published","We published updated n8n integration guides in the developer portal.",MEDIUM
+"Routine SSL rotation notice","Automated certificate renewal is scheduled for Sunday morning with zero downtime.",MEDIUM
+"Standard feature request: CSV export","Several users asked if we could add CSV export to the analytics view next quarter.",MEDIUM
+"Shop smarter with ChatGPT","Find the right product faster. ChatGPT Shopping made simple.",LOW
+"You are now using Gemini","Learn more about what you can do with Gemini.",LOW
+"Weekly company newsletter digest","Catch up on company highlights, team spotlights, and community stories from this week.",LOW
+"Optional lunch and learn on Friday","Join an optional 30-minute session on productivity tips this Friday at noon.",LOW
+"Office pantry snack survey","Vote for your favorite coffee beans and snacks for next month's kitchen restock.",LOW
+"Happy birthday wishes for November","Wishing all colleagues celebrating birthdays this month a wonderful celebration!",LOW
+"Photos from last weekend's picnic","Browse the shared photo album from our outdoor team picnic.",LOW
+"Podcast episode: Future of AI","Listen to our latest podcast episode discussing practical ML pipelines.",LOW
+"Thank you for subscribing to updates","You will receive monthly product news and occasional tips.",LOW
+"New recycling bins on floor 3","Labeled recycling bins have been placed beside the printer station.",LOW
+"Optional webinar on industry trends","Register if interested in next month's virtual webinar on SaaS growth.",LOW
+"Office holiday decoration contest","Feel free to decorate your desk area for the optional holiday contest next month.",LOW
+"Reminder: book club meets Thursday","Our optional workplace book club meets Thursday afternoon in Lounge B.",LOW
+"Coffee machine servicing complete","The espresso machine on the second floor is clean and ready to use.",LOW
+"Lost water bottle at reception","A blue steel water bottle was left near the front desk.",LOW
+"Year in review infographic","Check out our fun year-in-review stats and community milestones.",LOW
+"Weather tip for weekend commuters","Expect sunny skies and mild temperatures across the city this weekend.",LOW
+"New bicycle racks installed outside","Additional covered bike racks are now available near the east entrance.",LOW
+"General feedback box reminder","Share anonymous suggestions anytime via the workplace suggestion box.",LOW
+"Subscription preferences updated","Your email notification preferences have been saved.",LOW
+"Optional yoga class Wednesday","Sign up if you would like to join the evening wellness yoga session.",LOW
+"Spring hackathon recap video","Watch a 3-minute highlight reel from last month's student hackathon.",LOW
+"Community volunteer day photos","Thank you to everyone who joined last Saturday's park cleanup.",LOW
+"Monthly tech reading list","Here are five optional engineering blog posts curated by our team.",LOW
+"Holiday greeting from partner team","Wishing your entire team a joyful and relaxing holiday season.",LOW
+"New plants added to common area","Check out the new indoor plants brightening up the main collaboration space.",LOW
+"Updated guest Wi-Fi password","The guest Wi-Fi password for visitors this week is posted at reception.",LOW
+"Newsletter: Top 5 tips for clean inboxes","Simple habits to keep your workspace organized.",LOW
+"Welcome to the community forum","Introduce yourself and explore general discussion threads whenever you like.",LOW
+"FYI: Carpet cleaning this Saturday","Office carpets in the east wing will be shampooed over the weekend.",LOW
+"CRITICAL: Primary PostgreSQL database unreachable","Production database cluster stopped accepting connections; all services are failing immediately.",CRITICAL
+"URGENT SECURITY BREACH: Active intrusion detected","Unauthorized root access detected on production API server. Isolate host immediately.",CRITICAL
+"CRITICAL: Checkout payment system down 100%","All customer credit card transactions are failing with 500 errors across production.",CRITICAL
+"IMMEDIATE ACTION: Customer PII exposure reported","Publicly accessible storage bucket discovered containing sensitive customer records. Lock down now.",CRITICAL
+"CRITICAL SLA BREACH: Enterprise API offline","Apex Corp production environment has been down 60 minutes. Escalate to on-call engineer immediately.",CRITICAL
+"URGENT: Salary payroll run failed today","Direct deposit batch rejected by bank gateway; staff salaries will miss today's cutoff.",CRITICAL
+"PRODUCTION OUTAGE: Kubernetes ingress failing","All microservices returning 502 Bad Gateway after certificate rollout. Rollback now.",CRITICAL
+"RANSOMWARE ALERT: Endpoint encryption detected","EDR flagged active file encryption on finance workstation. Disconnect from network immediately.",CRITICAL
+"SYSTEM DOWN: Web portal returning 503 globally","100 percent of user requests are failing with Service Unavailable right now.",CRITICAL
+"EMERGENCY HOTFIX: Zero-day RCE vulnerability","CVE-2026-8810 actively exploited in the wild. Patch all edge proxies immediately.",CRITICAL
+"CRITICAL BUG: Production records being overwritten","Faulty batch script is corrupting customer rows in production DB. Abort job now.",CRITICAL
+"OUTAGE: Primary DNS records failing globally","Main company domain fails DNS resolution worldwide. Escalate to infrastructure immediately.",CRITICAL
+"CEO EMERGENCY: Major client outage escalation","Largest enterprise account threatening immediate contract cancellation over live downtime.",CRITICAL
+"PIPELINE HALTED: Zero emails processed since 06:00","Production n8n ingestion workflow crashed and emails are piling up unprocessed.",CRITICAL
+"CRITICAL: Production TLS certificate expired","All external API calls are failing SSL verification across mobile and web clients.",CRITICAL
+"OUT OF MEMORY: Inference service crashing every 2m","FastAPI ML container keeps OOM-killing in production under normal traffic.",CRITICAL
+"FRAUD ALERT: Unauthorized $120k wire requested","Detected active wire fraud attempt targeting accounts payable. Freeze transfers immediately.",CRITICAL
+"CRITICAL DDOS: Edge traffic spiked 50x","Origin servers overwhelmed by volumetric flood; activate DDoS mitigation immediately.",CRITICAL
+"BACKUP FAILURE: No valid DB backups for 72 hours","Automated PostgreSQL backups failed three nights straight; disk critically full.",CRITICAL
+"REGULATORY DEADLINE TODAY: Missing audit logs","Compliance regulator requires missing 48-hour audit trail before 5 PM today.",CRITICAL
+"OUTAGE: All admins locked out of IAM console","Broken SSO deployment locked every administrator out of production access.",CRITICAL
+"CRITICAL DISK FULL: Primary DB at 99.5% capacity","Database writes will halt within minutes unless old logs are purged immediately.",CRITICAL
+"LEGAL HOLD EMERGENCY: Export logs by 3 PM today","Court subpoena requires preserved communication export before 3 PM deadline today.",CRITICAL
+"DATACENTER FAILURE: Core switch offline","Primary datacenter link dropped; packet loss above 45 percent across production.",CRITICAL
+"EMERGENCY ROLLBACK: Auth broken in release v3.1","Every user login is rejected after v3.1 deployment. Revert immediately.",CRITICAL
+"ACTIVE PHISHING ATTACK: 50 staff targeted today","Mass credential-harvesting campaign hitting employees right now. Block sender domain immediately.",CRITICAL
+"CRITICAL DATA LEAK: Cross-tenant cache bug","Search endpoint returning private emails across organizations. Take endpoint offline now.",CRITICAL
+"DATACENTER OVERHEATING: Rack temp 45C","Server room cooling failed and critical hardware shutdowns are imminent.",CRITICAL
+"BREACH NOTIFICATION: 2-hour legal reporting window","Data protection regulator requires initial breach notice within 2 hours.",CRITICAL
+"CRITICAL BACKLOG: 100k webhook events stuck","Real-time alert queue stalled and customers are missing critical notifications.",CRITICAL
+"Urgent: Invoice 4410 overdue - suspension tomorrow","Account suspension scheduled tomorrow unless $18,000 overdue invoice is paid today.",HIGH
+"Urgent: Interviewer unavailable in 2 hours","Lead interviewer called in sick for today's 2 PM finalist interview; need replacement.",HIGH
+"High Priority: Enterprise quote needed by 5 PM","Prospect wants signed pricing proposal before end of day today to close this quarter.",HIGH
+"Urgent Bug: CRM lead sync broken today","Sales reps blocked from logging incoming leads since morning deployment. Fix today.",HIGH
+"Action Needed Today: Countersign customer MSA","Legal approved contract; countersign by EOD today so customer onboarding starts tomorrow.",HIGH
+"Escalated VIP Support Ticket #9102","Enterprise customer experiencing duplicate billing on 15 accounts. Resolve today.",HIGH
+"Urgent: New hire starts Monday without laptop","IT and HR must ship onboarding packet and laptop today for Monday start.",HIGH
+"Important Maintenance Tonight at 11 PM","Planned PostgreSQL upgrade tonight requires team readiness confirmation by 6 PM.",HIGH
+"Tax compliance sheets due tomorrow noon","Finance needs signed GST verification documents before tomorrow's deadline.",HIGH
+"High Priority: Admin password reset broken","Major client admin locked out ahead of tomorrow morning's product launch.",HIGH
+"Urgent: Complete finalist reference check today","Need reference verification by 4 PM today so we can issue the ML Engineer offer.",HIGH
+"Alert: API latency jumped above 5 seconds","Response times degraded 10x after morning traffic surge; investigate today.",HIGH
+"Urgent: Secondary domain expires in 48 hours","Renew API domain before Friday to avoid service disruption.",HIGH
+"Customer churn risk: 4 unresolved tickets","Account manager escalated VIP client waiting 4 days on support responses.",HIGH
+"Security update required within 24 hours","All engineering laptops must apply critical OS patch by tomorrow.",HIGH
+"Urgent sign-off for tomorrow's ad campaign","Marketing campaign launches 8 AM tomorrow and needs finance approval today.",HIGH
+"Key account renewal card declined","$30,000 annual renewal failed; contact client billing today.",HIGH
+"Urgent: Final year project slides due tonight","Submit review presentation deck to faculty guide before 8 PM tonight.",HIGH
+"Go-live blocker: SSO failing for 250-user org","New enterprise customer cannot log in on launch day; prioritize fix today.",HIGH
+"Urgent: Trade show demo kits stuck in customs","Coordinate express courier today ahead of Thursday morning expo.",HIGH
+"High Priority Bug: Invoice PDFs empty","Billing emails sent since yesterday have 0-byte PDF attachments.",HIGH
+"Compliance training due tomorrow for 12 staff","Send final reminder to complete mandatory ethics course before tomorrow's cutoff.",HIGH
+"Urgent PR #218 review before 5 PM freeze","Approve and merge release hotfix before today's deployment freeze.",HIGH
+"Payroll cutoff at 3 PM: missing timesheets","Submit remaining contractor hours today so Friday payroll processes.",HIGH
+"Staging broken before tomorrow 9 AM demo","Sales prospect demo is at 9 AM tomorrow and staging API returns 500s.",HIGH
+"Urgent: Technical RFP answers due tomorrow","Complete buyer questionnaire by tomorrow afternoon to remain shortlisted.",HIGH
+"High memory warning on ML inference pod","Container RAM at 89 percent; tune batch size today to avoid crashes.",HIGH
+"Finance portal account locked today","Verify identity and unlock CFO portal access before afternoon close.",HIGH
+"Board meeting moved to 9 AM tomorrow","Update executive slide deck tonight ahead of earlier board review.",HIGH
+"Urgent refund approval to prevent chargeback","Customer double-billed $2,100; approve refund today.",HIGH
+"Weekly sprint engineering summary","Summary of completed tickets, test coverage, and next week's sprint goals.",MEDIUM
+"Travel expense reimbursement for review","Submitted $210 hotel and train receipts from last week's trip.",MEDIUM
+"Proposed agenda for next Tuesday meeting","Attached topics for next week's cross-functional product sync.",MEDIUM
+"Request for university grade transcript","Need official academic transcript copies for next month's applications.",MEDIUM
+"Software license renewal next month","Design tool subscription renews in 3 weeks; confirm seat counts next week.",MEDIUM
+"Review draft technical blog post","Marketing requests engineering feedback on article draft by next Friday.",MEDIUM
+"Frontend candidate resume for review","Sharing CV for candidate we plan to schedule next week.",MEDIUM
+"Question on API search pagination","Clarify maximum page size parameter for future semantic search endpoint.",MEDIUM
+"Verify HRIS emergency contact details","Please update home address and emergency contacts by month end.",MEDIUM
+"PTO request for three days next month","Applying for paid annual leave on the 14th through 16th next month.",MEDIUM
+"Department budget forecast spreadsheet","Submit Q1 operational estimates before next Wednesday.",MEDIUM
+"Tech debt follow-up: shrink Docker image","Schedule container optimization work during next sprint.",MEDIUM
+"Q1 product roadmap review invite","Join us next Thursday to discuss customer feature priorities.",MEDIUM
+"Library reference book due next week","Return Pattern Recognition textbook to campus library by Monday.",MEDIUM
+"Request for updated vendor W-9","Upload refreshed tax documentation to vendor portal within 14 days.",MEDIUM
+"Walkthrough demo follow-up","Thanks for Tuesday's demo; team is reviewing and will reply next week.",MEDIUM
+"Employment verification letter request","Please provide HR employment letter sometime this week for lease.",MEDIUM
+"Minor dark mode contrast issue","Secondary labels appear slightly faint on preferences screen.",MEDIUM
+"Week 9 course syllabus posted","Updated reading assignments uploaded to university portal.",MEDIUM
+"December holiday coverage planning","Submit preferred holiday coverage dates by next Friday.",MEDIUM
+"Monthly AWS and Postgres cost report","Routine October infrastructure usage breakdown attached.",MEDIUM
+"Add EDUCATION category to team config","Admin request to update team category mapping next week.",MEDIUM
+"Code review for embedding helper","Please review refactored cosine similarity PR when available.",MEDIUM
+"Onboarding checklist reminder","Complete remaining orientation modules within your first two weeks.",MEDIUM
+"Schedule technical interview next week","Share available slots for 45-minute panel interview next Tuesday.",MEDIUM
+"Volume discount pricing inquiry","Evaluating seat expansion next quarter; please send standard rate card.",MEDIUM
+"Performance review cycle opening","Self-evaluations open Monday and close in three weeks.",MEDIUM
+"Updated n8n integration documentation","Published new workflow setup steps in developer portal.",MEDIUM
+"Routine SSL certificate rotation Sunday","Automated TLS renewal runs Sunday morning with zero downtime.",MEDIUM
+"Feature request: CSV analytics export","Users requested adding CSV download option in next quarter's roadmap.",MEDIUM
+"Shop smarter with ChatGPT","Find the right product faster. ChatGPT Shopping made simple.",LOW
+"You are now using Gemini","Learn more about what you can do with Gemini.",LOW
+"Friday company newsletter digest","Weekly highlights, team spotlights, and community news.",LOW
+"Optional lunch and learn Friday","Join an optional 30-minute talk on inbox productivity Friday at noon.",LOW
+"Office kitchen snack voting","Pick your favorite tea and snack options for next month's pantry order.",LOW
+"Monthly birthday wishes","Celebrating everyone with birthdays this month!",LOW
+"Photos from outdoor company picnic","Browse the shared album from last Saturday's picnic.",LOW
+"Podcast episode on AI workflows","Listen to our latest episode on modern FastAPI services.",LOW
+"Newsletter subscription confirmation","You will receive monthly tips and product updates.",LOW
+"New recycling stations on floor 2","Sorted recycling bins placed near the printer area.",LOW
+"Optional SaaS trends webinar","Register if interested in next month's virtual industry panel.",LOW
+"Desk decoration contest next month","Optional holiday workspace contest open for entries.",LOW
+"Book club meets Thursday afternoon","Workplace book club meets at 4 PM in Lounge B.",LOW
+"Coffee machine cleaning finished","Floor 2 espresso maker is serviced and ready.",LOW
+"Water bottle found at reception","Blue insulated bottle turned in at front desk.",LOW
+"Year in review highlights infographic","Fun milestones and stats from the past twelve months.",LOW
+"Weekend weather forecast tip","Sunny skies and mild temperatures expected this weekend.",LOW
+"New bicycle racks near east door","Extra covered bike parking installed outside.",LOW
+"Anonymous suggestion box reminder","Share general workplace ideas anytime via suggestion portal.",LOW
+"Notification preferences saved","Your email digest frequency settings were updated.",LOW
+"Optional Wednesday evening yoga","Sign up if you want to join this week's wellness yoga class.",LOW
+"Student hackathon highlight reel","Watch a 3-minute recap video from last month's event.",LOW
+"Park cleanup volunteer photos","Thanks to everyone who joined last Saturday's community event.",LOW
+"Monthly engineering reading list","Five optional blog articles curated by our developer team.",LOW
+"Season's greetings from partner team","Wishing your team a joyful and relaxing holiday break.",LOW
+"New indoor plants in lounge","Check out the new greenery added to common collaboration areas.",LOW
+"Weekly visitor Wi-Fi passphrase","Guest Wi-Fi password updated at reception.",LOW
+"Tips for keeping a clean inbox","Simple weekly habits for organizing emails.",LOW
+"Welcome to the community forum","Introduce yourself and browse general discussions anytime.",LOW
+"Weekend office carpet cleaning FYI","East wing carpets will be shampooed this Saturday.",LOW
